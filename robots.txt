@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /thanks/
+
+Sitemap: https://gamedevuppsala-glitch.github.io/livet-site/sitemap.xml

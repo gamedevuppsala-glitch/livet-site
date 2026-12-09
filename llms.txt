@@ -1,0 +1,13 @@
+# Livet
+
+> Livet is a free, calm life-tracking app for iPhone and Android. People build rituals (habits) across nine life aspects, check in on mood, keep memories, share progress selectively with friends and trusted Anchors, join challenges and read weekly insights. Data is stored in the EU.
+
+## Pages
+- [The calm life-tracking app for habits, mood and the people you trust](https://gamedevuppsala-glitch.github.io/livet-site/): Livet is a free app for iPhone and Android. Build rituals, check in on your mood, keep memories and share progress with people you trust. Your data stays in the EU.
+- [Livet for Teams: workplace wellbeing your people keep using](https://gamedevuppsala-glitch.github.io/livet-site/teams/): Livet for Teams puts colleagues and friends on one free app. Companies see anonymous group trends on a dashboard tuned to what they care about. Ask about a pilot.
+- [About Livet: founders, investors and press kit](https://gamedevuppsala-glitch.github.io/livet-site/about/): Livet is built by Ankur Jajoo (CEO), Ankit Jajoo (CMO) and Anmol Pandey (CTO). Traction, market, business model, roadmap, press kit and how to reach us.
+- [Privacy notice, terms and security](https://gamedevuppsala-glitch.github.io/livet-site/legal/): How this website handles your data, the terms for using it, and how to report a security issue. No cookies, no analytics, no trackers.
+
+## Download
+- [App Store](https://apps.apple.com/app/livet/id6762581387)
+- [Google Play](https://play.google.com/store/apps/details?id=com.flutterfly.equanimity)

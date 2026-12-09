@@ -1,0 +1,39 @@
+{
+ "name": "Livet",
+ "short_name": "Livet",
+ "description": "Track what matters. Grow with intention. Share selectively.",
+ "start_url": "/livet-site/",
+ "scope": "/livet-site/",
+ "display": "standalone",
+ "background_color": "#FFF9ED",
+ "theme_color": "#FFF9ED",
+ "icons": [
+  {
+   "src": "/livet-site/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/livet-site/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/livet-site/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ],
+ "related_applications": [
+  {
+   "platform": "itunes",
+   "url": "https://apps.apple.com/app/livet/id6762581387",
+   "id": "6762581387"
+  },
+  {
+   "platform": "play",
+   "url": "https://play.google.com/store/apps/details?id=com.flutterfly.equanimity",
+   "id": "com.flutterfly.equanimity"
+  }
+ ]
+}
