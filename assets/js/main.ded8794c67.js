@@ -68,7 +68,7 @@ for (const list of $$('[data-rituals]')) {
   const phone = list.closest('.phone-ui');
 
   // Check + swipe
-  for (const row of $$('[data-ritual="walk"]', list)) {
+  for (const row of $$('[data-swipe]', list)) {
     const btn = $('.rr-check', row);
     const name = $('.ap-rt b', row).textContent;
     const set = (done, how = 'logged') => {
