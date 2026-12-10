@@ -1,0 +1,1066 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Livet//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Livet · 75 Soft from 1 January 2027
+X-WR-CALDESC:All-day reminders from 1 January to 16 March 2027\, with the d
+ ay count and the four rules.
+NAME:Livet · 75 Soft from 1 January 2027
+DESCRIPTION:All-day reminders from 1 January to 16 March 2027\, with the da
+ y count and the four rules.
+X-APPLE-CALENDAR-COLOR:#4C662B
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:75soft-2027-1@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:75 Soft · Day 1 of 75
+DESCRIPTION:Day one. Set up the four rules as rituals in Livet and invite a
+  friend.\n\nToday:\n- Eat well (alcohol only on social occasions)\n- Train
+  45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n-
+  Read 10 pages\n\nThe rules and how to do it with friends: https://livet.s
+ ocial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soc
+ ial/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-2@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:75 Soft · Day 2 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-3@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:75 Soft · Day 3 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-4@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:75 Soft · Day 4 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-5@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:75 Soft · Day 5 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-6@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:75 Soft · Day 6 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-7@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:75 Soft · Day 7 of 75
+DESCRIPTION:One week done. Keep the targets you set on day one.\n\nToday:\n
+ - Eat well (alcohol only on social occasions)\n- Train 45 minutes (one act
+ ive recovery day a week)\n- Drink 3 litres of water\n- Read 10 pages\n\nTh
+ e rules and how to do it with friends: https://livet.social/guides/75-soft
+ -challenge/\nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-8@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:75 Soft · Day 8 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-9@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:75 Soft · Day 9 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-10@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:75 Soft · Day 10 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-11@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:75 Soft · Day 11 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-12@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:75 Soft · Day 12 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-13@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:75 Soft · Day 13 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-14@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:75 Soft · Day 14 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-15@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:75 Soft · Day 15 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-16@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:75 Soft · Day 16 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-17@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:75 Soft · Day 17 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-18@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:75 Soft · Day 18 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-19@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:75 Soft · Day 19 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-20@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:75 Soft · Day 20 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-21@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:75 Soft · Day 21 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-22@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:75 Soft · Day 22 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-23@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:75 Soft · Day 23 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-24@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:75 Soft · Day 24 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-25@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:75 Soft · Day 25 of 75
+DESCRIPTION:A third of the way.\n\nToday:\n- Eat well (alcohol only on soci
+ al occasions)\n- Train 45 minutes (one active recovery day a week)\n- Drin
+ k 3 litres of water\n- Read 10 pages\n\nThe rules and how to do it with fr
+ iends: https://livet.social/guides/75-soft-challenge/\nTrack it free in Li
+ vet: https://livet.social/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-26@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:75 Soft · Day 26 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-27@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:75 Soft · Day 27 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-28@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:75 Soft · Day 28 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-29@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:75 Soft · Day 29 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-30@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:75 Soft · Day 30 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-31@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:75 Soft · Day 31 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-32@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:75 Soft · Day 32 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-33@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:75 Soft · Day 33 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-34@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:75 Soft · Day 34 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-35@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:75 Soft · Day 35 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-36@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:75 Soft · Day 36 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-37@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:75 Soft · Day 37 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-38@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:75 Soft · Day 38 of 75
+DESCRIPTION:Halfway.\n\nToday:\n- Eat well (alcohol only on social occasion
+ s)\n- Train 45 minutes (one active recovery day a week)\n- Drink 3 litres 
+ of water\n- Read 10 pages\n\nThe rules and how to do it with friends: http
+ s://livet.social/guides/75-soft-challenge/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-39@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:75 Soft · Day 39 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-40@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:75 Soft · Day 40 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-41@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:75 Soft · Day 41 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-42@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:75 Soft · Day 42 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-43@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:75 Soft · Day 43 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-44@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:75 Soft · Day 44 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-45@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:75 Soft · Day 45 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-46@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:75 Soft · Day 46 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-47@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:75 Soft · Day 47 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-48@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:75 Soft · Day 48 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-49@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:75 Soft · Day 49 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-50@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:75 Soft · Day 50 of 75
+DESCRIPTION:Two thirds done.\n\nToday:\n- Eat well (alcohol only on social 
+ occasions)\n- Train 45 minutes (one active recovery day a week)\n- Drink 3
+  litres of water\n- Read 10 pages\n\nThe rules and how to do it with frien
+ ds: https://livet.social/guides/75-soft-challenge/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-51@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:75 Soft · Day 51 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-52@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:75 Soft · Day 52 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-53@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:75 Soft · Day 53 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-54@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:75 Soft · Day 54 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-55@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:75 Soft · Day 55 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-56@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:75 Soft · Day 56 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-57@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:75 Soft · Day 57 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-58@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:75 Soft · Day 58 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-59@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:75 Soft · Day 59 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-60@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:75 Soft · Day 60 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-61@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:75 Soft · Day 61 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-62@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:75 Soft · Day 62 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-63@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:75 Soft · Day 63 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-64@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:75 Soft · Day 64 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-65@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:75 Soft · Day 65 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-66@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:75 Soft · Day 66 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-67@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:75 Soft · Day 67 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-68@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:75 Soft · Day 68 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-69@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:75 Soft · Day 69 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-70@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:75 Soft · Day 70 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-71@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:75 Soft · Day 71 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-72@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:75 Soft · Day 72 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-73@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:75 Soft · Day 73 of 75
+DESCRIPTION:Today:\n- Eat well (alcohol only on social occasions)\n- Train 
+ 45 minutes (one active recovery day a week)\n- Drink 3 litres of water\n- 
+ Read 10 pages\n\nThe rules and how to do it with friends: https://livet.so
+ cial/guides/75-soft-challenge/\nTrack it free in Livet: https://livet.soci
+ al/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-74@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:75 Soft · Day 74 of 75
+DESCRIPTION:One more day.\n\nToday:\n- Eat well (alcohol only on social occ
+ asions)\n- Train 45 minutes (one active recovery day a week)\n- Drink 3 li
+ tres of water\n- Read 10 pages\n\nThe rules and how to do it with friends:
+  https://livet.social/guides/75-soft-challenge/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75soft-2027-75@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:75 Soft · Day 75 of 75
+DESCRIPTION:Last day. Look back at your weekly insights and decide what sta
+ ys.\n\nToday:\n- Eat well (alcohol only on social occasions)\n- Train 45 m
+ inutes (one active recovery day a week)\n- Drink 3 litres of water\n- Read
+  10 pages\n\nThe rules and how to do it with friends: https://livet.social
+ /guides/75-soft-challenge/\nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/75-soft-challenge/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

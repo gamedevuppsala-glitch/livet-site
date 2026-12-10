@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Livet//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Livet · Weekly review\, Sundays at 19:00
+X-WR-CALDESC:Twenty minutes every Sunday evening with three questions about
+  your week\, after Ray Dalio's Principles.
+NAME:Livet · Weekly review\, Sundays at 19:00
+DESCRIPTION:Twenty minutes every Sunday evening with three questions about 
+ your week\, after Ray Dalio's Principles.
+X-APPLE-CALENDAR-COLOR:#4C662B
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:weekly-review@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261213T190000
+DURATION:PT20M
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Weekly review: pain + reflection
+DESCRIPTION:Twenty minutes\, three questions:\n1. What went wrong or hurt t
+ his week?\n2. What really caused it?\n3. What will I do differently next w
+ eek?\n\nWrite the answers down. Next Sunday\, check whether the change hel
+ d.\n\nThe guide: https://livet.social/guides/ray-dalio-principles/\nLivet'
+ s weekly insights: https://livet.social/
+URL:https://livet.social/guides/ray-dalio-principles/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

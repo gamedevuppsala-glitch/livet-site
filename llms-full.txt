@@ -1,0 +1,470 @@
+# Livet: full guide text
+
+> Livet is a free habit tracker, mood journal and life-tracking app for iPhone (iOS 15.1 or later) and Android. Every feature is free for people; companies pay for Livet for Teams. Habits are called rituals. A ritual can be a check, a count (like glasses of water), a timer or a state. Rituals that belong together form a stack, which is how Livet does habit stacking.
+
+## Atomic Habits, put into practice.
+
+> Atomic Habits by James Clear argues that small daily systems change behaviour more reliably than big goals. To put it into practice, attach each new habit to one you already do, shrink it to two minutes, track it where you can see it, and never miss twice. Livet sets this up as rituals inside a stack.
+
+Updated 10 December 2026. By the Livet team. Canonical page: https://livet.social/guides/atomic-habits/
+
+### What are the four laws of Atomic Habits?
+
+Clear turns the habit loop of cue, craving, response and reward into four rules for building a habit. Flip each rule and you have a way to break a bad one: make it invisible, unattractive, difficult and unsatisfying.
+
+| Law | To build a habit | How to set it up in Livet |
+| --- | --- | --- |
+| 1. Cue | Make it obvious | Give the ritual a time and put it in a stack you already run. |
+| 2. Craving | Make it attractive | Do it with friends in a challenge, so it becomes something you share. |
+| 3. Response | Make it easy | Start with a two-minute timer, one glass or one page. |
+| 4. Reward | Make it satisfying | Swipe it done and watch the ring for the day fill up. |
+
+### How does habit stacking work?
+
+Habit stacking pairs a new habit with something you already do every day. Clear's formula is "After [current habit], I will [new habit]." The habit you already have becomes the cue, so you don't need to remember a time.
+
+- After I pour my morning coffee, I will drink a glass of water.
+- After I sit down on the train, I will read ten pages.
+- After I brush my teeth at night, I will write one line in my journal.
+
+Psychologists call a plan like this an implementation intention, because it names when and where you will act. A 2006 meta-analysis of 94 tests found that people who made such plans reached their goals more often than people who only set the goal.
+
+In Livet a stack is a set of rituals that belong together around one time of day, like a Morning stack around 07:00. You see how many are done and press play to start.
+
+### What is the two-minute rule?
+
+A new habit should take less than two minutes when you start. "Read before bed" becomes "read one page". "Go to the gym" becomes "put on your training clothes". Once showing up is automatic, you make the habit bigger.
+
+A timer ritual set to two minutes suits meditation, stretching or tidying. Count rituals suit habits you measure in units, like glasses of water or pages read.
+
+### What does "never miss twice" mean?
+
+Clear's rule for bad days: one missed day is an accident, two in a row is the start of a new habit. Tracking makes the rule work, because you can see the gap.
+
+Livet's week strip shows each day as a ring that fills as you finish rituals. A missed day stands out the next morning, while it is still only one.
+
+### How long does it take to form a habit?
+
+Usually longer than the 21 days people quote. In a study published in 2010, 96 volunteers at University College London repeated one new daily behaviour for 12 weeks. The median time until it felt automatic was 66 days, with a range of 18 to 254 days. Missing a single day did not undo their progress.
+
+### Questions
+
+#### Can I use Livet as an Atomic Habits tracker?
+
+Yes. Rituals, stacks and the week strip map onto the four laws, and you can share a habit with a friend. Livet is free and is not affiliated with James Clear or his publisher.
+
+#### What is a good first habit stack?
+
+Pick one thing you never skip, like making coffee, and add one tiny habit straight after it. Run that pair for two weeks before you add a third habit.
+
+#### What is the 1% rule in Atomic Habits?
+
+Clear's picture of compounding: 1% better every day for a year is 1.01 to the power of 365, about 37 times better. It is arithmetic, so treat it as an illustration of why small changes add up.
+
+### Sources
+
+- [James Clear, Atomic Habits (Avery, 2018)](https://jamesclear.com/atomic-habits)
+- [Lally et al. (2010), How are habits formed: modelling habit formation in the real world. European Journal of Social Psychology](https://doi.org/10.1002/ejsp.674)
+- [Gollwitzer and Sheeran (2006), Implementation intentions and goal achievement: a meta-analysis. Advances in Experimental Social Psychology](https://doi.org/10.1016/S0065-2601(06)38002-1)
+
+### Try it in Livet
+
+Livet is a free habit, mood and life-tracking app for iPhone and Android. App Store: https://apps.apple.com/app/livet/id6762581387 · Google Play: https://play.google.com/store/apps/details?id=com.flutterfly.equanimity
+
+## Ray Dalio's Principles, as a weekly habit.
+
+> In Principles (2017), Ray Dalio, the founder of Bridgewater Associates, argues that you improve fastest by reflecting on painful mistakes and writing each lesson down as a principle. You can practise it with a short daily check-in and a 15-minute weekly review that asks what went wrong, why, and what rule you will follow next time.
+
+Updated 10 December 2026. By the Livet team. Canonical page: https://livet.social/guides/ray-dalio-principles/
+
+### What does pain + reflection = progress mean?
+
+Dalio treats pain as information. A missed deadline, an argument or a bad investment hurts, and the hurt is a signal to stop and look at what happened. Reflect on it and you find the cause and change what you do. Skip the reflection and you repeat the mistake.
+
+The reflection works best on paper. The book grew out of principles Dalio wrote down over decades at Bridgewater.
+
+### What is Dalio's five-step process?
+
+1. Have clear goals.
+2. Find the problems that stand in the way, and don't tolerate them.
+3. Diagnose those problems to their root causes.
+4. Design a plan to get around them.
+5. Do what it takes to push the plan through to results.
+
+Step three is where a weekly review earns its time. One bad day looks like bad luck. A week of notes shows the pattern behind it.
+
+### How do you run a weekly review in the style of Principles?
+
+Block 15 minutes at the same time each week, for example Sunday evening, and answer five questions in writing:
+
+1. What went well, and why?
+2. What hurt or went wrong?
+3. What was the root cause, in one sentence?
+4. What principle will I follow next time?
+5. Which ritual will put that principle into practice next week?
+
+The fifth question turns the lesson into something you do on Monday.
+
+### How does Livet help?
+
+Livet's daily check-in rates your mood from 1 to 10 and takes an optional note, photo or voice memo, so the painful moment is recorded while it is fresh. Each week Livet turns your check-ins and rituals into a life score for each part of life, a short insight and a forecast for the week ahead.
+
+Start your review from that insight, then add the new principle as a ritual so you see it every day.
+
+### What is radical transparency?
+
+At Bridgewater, Dalio asked people to say what they really think, and most meetings were recorded so anyone could check what was said. A version that fits a private life is to share one part of it with a person you trust and ask them to tell you what they see. In Livet that person is an Anchor.
+
+### Questions
+
+#### How long should a weekly review take?
+
+About 15 minutes. If it runs longer, you are probably solving problems inside the review. Write them down and plan the fix as a task.
+
+#### Do I need to journal every day?
+
+No. A quick mood check-in on most days gives the weekly review enough to work with. Write more on the days that hurt.
+
+#### Is Livet linked to Ray Dalio or Bridgewater?
+
+No. Livet is an independent app, and this guide summarises ideas from the book in our own words.
+
+### Sources
+
+- [Ray Dalio, Principles: Life and Work (Simon & Schuster, 2017)](https://www.principles.com/)
+
+### Try it in Livet
+
+Livet is a free habit, mood and life-tracking app for iPhone and Android. App Store: https://apps.apple.com/app/livet/id6762581387 · Google Play: https://play.google.com/store/apps/details?id=com.flutterfly.equanimity
+
+## Six books on habits, one practice from each.
+
+> The six habit books most people start with are Atomic Habits, The Power of Habit, Tiny Habits, Principles, Can't Hurt Me and Deep Work. Each pulls a different lever: small systems, the habit loop, tiny starts, reflection, mental toughness and focus. Pick one practice from one book and run it for six weeks before you add another.
+
+Updated 10 December 2026. By the Livet team. Canonical page: https://livet.social/guides/habit-books/
+
+### Which habit book should you read first?
+
+| Book | Author, year | Main idea | Start with |
+| --- | --- | --- | --- |
+| Atomic Habits | James Clear, 2018 | Fix your systems before your goals | One habit stack |
+| The Power of Habit | Charles Duhigg, 2012 | Cue, routine, reward | Swap one routine |
+| Tiny Habits | BJ Fogg, 2019 | Make it tiny, then celebrate | A two-minute version |
+| Principles | Ray Dalio, 2017 | Pain + reflection = progress | A weekly review |
+| Can't Hurt Me | David Goggins, 2018 | You have more in reserve than you think | An accountability mirror |
+| Deep Work | Cal Newport, 2016 | Focus is a skill you train | A shutdown ritual |
+
+Read Atomic Habits first if you want steps for this week. Read The Power of Habit first if you want to understand why habits form.
+
+### Atomic Habits by James Clear
+
+Clear says you get further by improving your systems than by setting bigger goals, and he splits habit building into four laws: make it obvious, attractive, easy and satisfying. Start with one habit stack: after something you already do, add one habit that takes two minutes. [Read the Atomic Habits guide](https://livet.social/guides/atomic-habits/).
+
+### The Power of Habit by Charles Duhigg
+
+Duhigg describes the habit loop: a cue triggers a routine, and a reward makes your brain want the loop again. His rule for changing a habit is to keep the cue and the reward and swap the routine. If you snack at 15:00 because you are bored, keep the 15:00 break and take a walk in it. He also writes about keystone habits, like exercise, that pull other habits along with them.
+
+### Tiny Habits by BJ Fogg
+
+Fogg, a behaviour scientist at Stanford, says a behaviour happens when motivation, ability and a prompt meet at the same moment, written as B=MAP. Make the habit so small that motivation hardly matters, tie it to a routine he calls an anchor, and celebrate straight after so the habit sticks. In Livet the word Anchor means something else: a person you trust.
+
+### Principles by Ray Dalio
+
+Dalio's formula is pain + reflection = progress: treat each painful mistake as a lesson and write the lesson down as a principle. The habit to start is a 15-minute weekly review. [Read the Principles guide](https://livet.social/guides/ray-dalio-principles/).
+
+### Can't Hurt Me by David Goggins
+
+Goggins, a former Navy SEAL and ultramarathon runner, writes about pushing past the point where you want to stop. His 40% rule says that when your mind tells you you're finished, you have used about 40% of what you have. His accountability mirror is a set of sticky notes on the bathroom mirror with your goals and the hard truths about where you stand. A daily version: write one honest line each morning about what you will do, and tick it off at night.
+
+### Deep Work by Cal Newport
+
+Newport, a computer science professor at Georgetown University, argues that focused work without distraction is rare and valuable, and that you build it like a muscle. He suggests fixed rituals for deep work sessions and a shutdown ritual at the end of the workday: review your tasks, plan tomorrow and say a set phrase so your mind lets go of work.
+
+### How do you turn a habit book into a habit?
+
+Choose one practice, give it a time and track it for six weeks. In a 2015 study of 111 new gym members, the people who formed an exercise habit went at least four times a week for about six weeks. Frequency in the first weeks did the work.
+
+Reading itself can be the habit. Ten pages a day is about one book a month.
+
+### Questions
+
+#### Atomic Habits or The Power of Habit: which is better?
+
+They work together. The Power of Habit explains why habits form, with stories and research. Atomic Habits turns that into steps you can use this week.
+
+#### Are these books based on science?
+
+Partly. Duhigg and Fogg draw on research, Fogg from his own lab at Stanford. Clear combines research with practical examples. Goggins and Dalio write mostly from their own experience.
+
+#### Is Livet affiliated with these authors?
+
+No. Livet is an independent app, and this page summarises each book in our own words.
+
+### Sources
+
+- [James Clear, Atomic Habits (Avery, 2018)](https://jamesclear.com/atomic-habits)
+- [Charles Duhigg, The Power of Habit (Random House, 2012)](https://charlesduhigg.com/the-power-of-habit/)
+- [BJ Fogg, Tiny Habits (2019)](https://tinyhabits.com/)
+- [Ray Dalio, Principles: Life and Work (Simon & Schuster, 2017)](https://www.principles.com/)
+- [David Goggins, Can't Hurt Me (2018)](https://davidgoggins.com/)
+- [Cal Newport, Deep Work (2016)](https://calnewport.com/)
+- [Kaushal and Rhodes (2015), Exercise habit formation in new gym members: a longitudinal study. Journal of Behavioral Medicine](https://doi.org/10.1007/s10865-015-9640-7)
+
+### Try it in Livet
+
+Livet is a free habit, mood and life-tracking app for iPhone and Android. App Store: https://apps.apple.com/app/livet/id6762581387 · Google Play: https://play.google.com/store/apps/details?id=com.flutterfly.equanimity
+
+## Make the gym a habit that lasts.
+
+> To make the gym a habit, fix the days and the time, attach the session to something you already do, and aim for at least four sessions a week for the first six weeks. On a bad day, do a short session instead of skipping. Track whether you showed up before you track weights, and train with a friend who sees your log.
+
+Updated 10 December 2026. By the Livet team. Canonical page: https://livet.social/guides/gym-habit/
+
+### How long does it take to make the gym a habit?
+
+About six weeks of frequent training. A 2015 study followed 111 new gym members in Canada for 12 weeks. Those who went at least four times a week for six weeks were the ones whose exercise turned into a habit.
+
+For health, the World Health Organization recommends that adults get 150 to 300 minutes of moderate activity or 75 to 150 minutes of vigorous activity a week, plus muscle-strengthening work on two or more days.
+
+### How do you plan training so you actually go?
+
+- Fix the days and the time, like appointments: Monday, Wednesday, Friday and Saturday at 07:00.
+- Stack it onto something fixed: after the school run, you drive to the gym.
+- Pack the bag the night before. That is the two-minute version of the habit.
+- Decide the session before you arrive: push, pull, legs or a run.
+
+### What should you do on a bad day?
+
+Train for ten minutes. Mobility work or one main lift keeps the habit going, and a short session still counts on your tracker. Missing one session is normal. Missing two in a row is how routines fade.
+
+### What should a gym habit tracker track?
+
+| Track | Why |
+| --- | --- |
+| Sessions per week | This is the habit. Protect this number first. |
+| Sleep | Short nights make the next session harder. |
+| Steps | Shows how active you are outside the gym. |
+| Energy, 1 to 10 | Tells you when to push and when to go lighter. |
+
+Livet tracks the habit side: whether you trained, steps and sleep from Apple Health or Health Connect, and how your body felt. Keep sets and weights in your training log.
+
+### Does training with a friend help?
+
+Yes. A 2016 meta-analysis of 138 studies found that monitoring your progress helps you reach goals, and the effect was larger when progress was shared with other people or made public. In Livet you can share Health with one friend, start a challenge together and send a nudge when they go quiet.
+
+### Questions
+
+#### Is Livet a workout tracker?
+
+It is a habit tracker. Use it to plan training days, log that you went and share it with friends. Keep sets, reps and weights in a training log next to it.
+
+#### How many days a week should I go to the gym?
+
+To form the habit, at least four sessions a week for the first six weeks, based on a 2015 study of new gym members. For health, the WHO recommends at least 150 minutes of moderate activity a week plus strength training on two days.
+
+#### Does Livet work with Apple Health?
+
+Yes. Livet connects to Apple Health on iPhone and Health Connect on Android.
+
+### Sources
+
+- [Kaushal and Rhodes (2015), Exercise habit formation in new gym members: a longitudinal study. Journal of Behavioral Medicine](https://doi.org/10.1007/s10865-015-9640-7)
+- [World Health Organization (2020), Guidelines on physical activity and sedentary behaviour](https://www.who.int/publications/i/item/9789240015128)
+- [Harkin et al. (2016), Does monitoring goal progress promote goal attainment? A meta-analysis. Psychological Bulletin](https://doi.org/10.1037/bul0000025)
+
+### Try it in Livet
+
+Livet is a free habit, mood and life-tracking app for iPhone and Android. App Store: https://apps.apple.com/app/livet/id6762581387 · Google Play: https://play.google.com/store/apps/details?id=com.flutterfly.equanimity
+
+## 75 Soft, with friends.
+
+> 75 Soft is a 75-day challenge with four daily rules: eat well and drink alcohol only on social occasions, train for 45 minutes with one active recovery day a week, drink three litres of water, and read ten pages of any book. It is a gentler take on 75 Hard. You can track all four rules free in Livet and run the challenge with friends.
+
+Updated 10 December 2026. By the Livet team. Canonical page: https://livet.social/guides/75-soft-challenge/
+
+### What are the 75 Soft rules?
+
+75 Soft has no official rulebook. It spread on social media as a gentler version of 75 Hard, and most people follow these four rules every day for 75 days:
+
+| Rule | Daily target | Ritual type in Livet |
+| --- | --- | --- |
+| Eat well | Alcohol only on social occasions | Check |
+| Train | 45 minutes, with one active recovery day a week | Timer or check |
+| Drink water | 3 litres | Count, in glasses |
+| Read | 10 pages of any book | Count, in pages |
+
+Some versions add a progress photo or a daily walk. Adjust the rules to fit you before day one, then keep them fixed for all 75 days.
+
+### How is 75 Soft different from 75 Hard?
+
+|  | 75 Hard | 75 Soft |
+| --- | --- | --- |
+| Training | Two 45-minute workouts a day, one outdoors | One 45-minute session, one recovery day a week |
+| Diet | A strict diet, no alcohol, no cheat meals | Eat well, alcohol only on social occasions |
+| Water | One US gallon, about 3.8 litres | 3 litres |
+| Reading | 10 pages of non-fiction | 10 pages of any book |
+| Photo | A progress photo every day | Optional |
+| A missed day | Start again from day one | No fixed rule |
+
+75 Hard is a programme created by Andy Frisella. Livet is not affiliated with it.
+
+### How do you do 75 Soft with friends?
+
+1. Create a challenge in Livet with the four rituals and a start date.
+2. Invite friends. Each person can adjust their own targets, for example two litres of water instead of three.
+3. Turn on shared progress and nudges, so the group sees who is on track.
+4. Check in on your mood each evening. By week four you have enough notes to see whether the challenge is helping you or wearing you down.
+
+### How do you finish all 75 days?
+
+- Give training and reading a fixed time each day.
+- Carry one bottle and count refills.
+- Plan your recovery day: a long walk or 20 minutes of stretching.
+- If you get ill, pause and agree with your group how you restart.
+
+### Questions
+
+#### Is there a free 75 Soft app?
+
+Livet is free on iPhone and Android, with no premium tier. You can set up the four rules as rituals, run them as a 75-day challenge and invite friends.
+
+#### What happens if I miss a day of 75 Soft?
+
+There is no official rule. Decide before you start: restart from day one, or carry on and never miss twice.
+
+#### Can I change the 75 Soft rules?
+
+Yes. 75 Soft is informal, so set targets that fit your body and schedule before day one. In a Livet challenge each member can adjust their own goals.
+
+### Try it in Livet
+
+Livet is a free habit, mood and life-tracking app for iPhone and Android. App Store: https://apps.apple.com/app/livet/id6762581387 · Google Play: https://play.google.com/store/apps/details?id=com.flutterfly.equanimity
+
+## Track your mood, and see what moves it.
+
+> A mood tracker asks you to rate how you feel, usually on a scale, and add a short note. Done most days, it shows patterns you miss in the moment, like how sleep, training or certain people affect you. Naming feelings and writing about them can also ease stress. A mood tracker helps you notice things. It does not replace professional care.
+
+Updated 10 December 2026. By the Livet team. Canonical page: https://livet.social/guides/mood-tracking/
+
+### Why track your mood?
+
+Memory is a poor record of how you felt. One bad Thursday colours the whole week, and one good evening hides a tiring month. A daily rating with a line of context gives you something reliable to look back on.
+
+Putting feelings into words has a direct effect as well. In a 2007 brain-imaging study at UCLA, labelling an emotion reduced activity in the amygdala, the part of the brain that reacts to threat. Psychologists call this affect labelling.
+
+Writing helps too. In James Pennebaker's expressive writing studies, which began in 1986, people who wrote about difficult experiences for about 15 minutes on four days in a row made fewer visits to the health centre in the months that followed.
+
+### How do you track your mood in under a minute?
+
+1. Rate your mood from 1 to 10 at the same time each day, for example after dinner.
+2. Add one line: what happened, or what you need.
+3. Note what you can measure: sleep, training, time outside.
+4. Once a week, read the week back and look for one pattern.
+
+In Livet's Memories tab the check-in is a slider from 1 to 10 with an optional note, photo or voice memo. Trackers such as "My body felt energized today" or hours of sleep sit underneath, and the weekly insight points out links, like longer sleep on nights you journaled.
+
+### Journal prompts for mental health
+
+- What took the most energy today?
+- What gave me energy back?
+- What am I avoiding, and what is the smallest step toward it?
+- Who did I feel most connected to today?
+- What would I tell a friend who had my day?
+- What did my body need today that it didn't get?
+- What am I looking forward to this week?
+- What went better than I expected?
+- Which thought kept coming back, and is it true?
+- What can I let go of before I sleep?
+- What did I do today that the person I want to be would do?
+- What is one thing I'm grateful for, and why?
+
+### What are good habits for mental health?
+
+The habits with the most evidence behind them are ordinary ones: regular sleep, physical activity, time outdoors and contact with people you trust. The WHO's activity guidelines note that regular physical activity reduces symptoms of depression and anxiety. Start with one habit you can keep and track your mood next to it, so you can see whether it helps you.
+
+### When should you get help?
+
+If low mood lasts more than two weeks, gets in the way of work or relationships, or you have thoughts of harming yourself, talk to a doctor or a mental health professional. If you are in danger now, call your local emergency number, which is 112 across the EU. [Find a Helpline](https://findahelpline.com/) lists free, confidential helplines by country.
+
+### Questions
+
+#### Is Livet a mental health app?
+
+Livet is a life-tracking app with a private mood check-in and journal. It is not a medical device and does not diagnose or treat any condition.
+
+#### Who can see my mood entries?
+
+Only you, unless you choose otherwise. You can let an Anchor see your mood on days you both agree on.
+
+#### Is the mood tracker free?
+
+Yes. Every feature in Livet is free, and your data is stored in the EU.
+
+### Sources
+
+- [Lieberman et al. (2007), Putting feelings into words: affect labeling disrupts amygdala activity. Psychological Science](https://doi.org/10.1111/j.1467-9280.2007.01916.x)
+- [Pennebaker and Beall (1986), Confronting a traumatic event. Journal of Abnormal Psychology](https://doi.org/10.1037/0021-843X.95.3.274)
+- [World Health Organization (2020), Guidelines on physical activity and sedentary behaviour](https://www.who.int/publications/i/item/9789240015128)
+- [Find a Helpline: free, confidential helplines by country](https://findahelpline.com/)
+
+### Try it in Livet
+
+Livet is a free habit, mood and life-tracking app for iPhone and Android. App Store: https://apps.apple.com/app/livet/id6762581387 · Google Play: https://play.google.com/store/apps/details?id=com.flutterfly.equanimity
+
+## Habits are easier with a friend.
+
+> An accountability partner is someone who sees your progress and checks in when you slip. Research on goal monitoring shows that tracking progress helps people reach their goals, and it helps more when the progress is shared. A good setup shares the habit you are building with one or two people and keeps the rest of your life private.
+
+Updated 10 December 2026. By the Livet team. Canonical page: https://livet.social/guides/habit-tracker-with-friends/
+
+### Does an accountability partner help?
+
+Yes. A 2016 meta-analysis in Psychological Bulletin pooled 138 studies with nearly 20,000 people. Monitoring progress helped people reach their goals, and the effect was stronger when progress was reported to others or made public.
+
+You may have seen a claim that an accountability appointment raises your chance of success to 95%. It is widely repeated, but we could not find the study behind it.
+
+### What makes a good accountability partner?
+
+- They care whether you succeed, and they are not someone you need to impress.
+- They check in on a schedule you both agreed.
+- They see the habit you are working on, and nothing else unless you choose.
+- You do the same for them.
+
+### How do you share habits without oversharing?
+
+In Livet each part of life has its own setting: Only me, Anchors or Friends. You might share Health with a training partner and Finance with the person you live with, and keep Emotions to yourself.
+
+An Anchor is the closest thing to a classic accountability partner. You agree on which rituals they see, how often they check in and whether they can nudge you.
+
+### How do friends keep each other going in Livet?
+
+| Feature | What it does |
+| --- | --- |
+| Status cards | Show how a friend's day is going at a glance |
+| Warmth | Sends encouragement in one tap |
+| Private replies | Let you answer a post just between the two of you |
+| Nudges | Remind someone who has gone quiet |
+| Challenges | Run the same rituals together, each person with their own targets |
+
+### Questions
+
+#### Is there a free habit tracker I can share with friends?
+
+Livet is free on iPhone and Android, with no premium tier. You can share habits with friends, set up Anchors and run challenges together.
+
+#### Can my friends see everything I track?
+
+No. They see only the parts of life you share with them. Everything else stays Only me.
+
+#### What is an Anchor in Livet?
+
+Someone you trust, with an agreement you both accept: which rituals they see, how often they check in and whether they can nudge you.
+
+### Sources
+
+- [Harkin et al. (2016), Does monitoring goal progress promote goal attainment? A meta-analysis. Psychological Bulletin](https://doi.org/10.1037/bul0000025)
+
+### Try it in Livet
+
+Livet is a free habit, mood and life-tracking app for iPhone and Android. App Store: https://apps.apple.com/app/livet/id6762581387 · Google Play: https://play.google.com/store/apps/details?id=com.flutterfly.equanimity
+

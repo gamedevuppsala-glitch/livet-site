@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Livet//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Livet · Four gym sessions a week
+X-WR-CALDESC:Monday\, Tuesday\, Thursday and Saturday at 18:00. Download th
+ e file instead to move them around your week.
+NAME:Livet · Four gym sessions a week
+DESCRIPTION:Monday\, Tuesday\, Thursday and Saturday at 18:00. Download the
+  file instead to move them around your week.
+X-APPLE-CALENDAR-COLOR:#4C662B
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:gym-week@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261214T180000
+DURATION:PT60M
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,TH,SA
+SUMMARY:Gym session
+DESCRIPTION:A ten-minute session still counts. Pack the bag the night befor
+ e.\n\nHow to make the gym a habit: https://livet.social/guides/gym-habit/\
+ nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/gym-habit/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

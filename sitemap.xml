@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://livet.social/</loc><lastmod>2026-12-10</lastmod><priority>1</priority></url>
+  <url><loc>https://livet.social/guides/</loc><lastmod>2026-12-10</lastmod><priority>0.9</priority></url>
+  <url><loc>https://livet.social/guides/atomic-habits/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://livet.social/guides/ray-dalio-principles/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://livet.social/guides/habit-books/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://livet.social/guides/gym-habit/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://livet.social/guides/75-soft-challenge/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://livet.social/guides/mood-tracking/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://livet.social/guides/habit-tracker-with-friends/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://livet.social/teams/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://livet.social/about/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
   <url><loc>https://livet.social/legal/</loc><lastmod>2026-12-10</lastmod><priority>0.3</priority></url>

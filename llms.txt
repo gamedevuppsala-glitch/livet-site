@@ -1,13 +1,51 @@
 # Livet
 
-> Livet is a free, calm life-tracking app for iPhone and Android. People build rituals (habits) across nine life aspects, check in on mood, keep memories, share progress selectively with friends and trusted Anchors, join challenges and read weekly insights. Data is stored in the EU.
+> Livet is a free habit tracker and mood journal for iPhone and Android. People build rituals and habit stacks, check in on their mood, share progress with friends and trusted Anchors, run challenges together and read weekly insights. Data is stored in the EU.
+
+Key facts:
+
+- Livet is a free habit tracker, mood journal and life-tracking app for iPhone (iOS 15.1 or later) and Android.
+- Every feature is free for people; companies pay for Livet for Teams.
+- Habits are called rituals. A ritual can be a check, a count (like glasses of water), a timer or a state. Rituals that belong together form a stack, which is how Livet does habit stacking.
+- Rituals cover nine parts of life: health and fitness, emotions and mindfulness, relationships, career and work, finance, learning and productivity, creativity and play, recovery and reflection, and everything else.
+- Memories holds a daily mood check-in from 1 to 10 with notes, photos or voice, prompts to reflect and trackers.
+- People shows friends' progress. An Anchor is a trusted person with an agreement on which rituals they see, how often they check in and whether they can nudge you.
+- Challenges let friends run the same rituals together, each with their own targets.
+- Each part of life has its own privacy setting: Only me, Anchors or Friends.
+- Weekly insights give a life score for each part of life and a forecast for the next week.
+- Livet connects to Apple Health and Health Connect. Data is stored in the EU and can be exported or deleted at any time.
+- Founders: Ankur Jajoo (CEO), Ankit Jajoo (CMO), Anmol Pandey (CTO). Contact: ankit.jajoo369@gmail.com.
 
 ## Pages
-- [The calm life-tracking app for habits, mood and the people you trust](https://livet.social/): Livet is a free app for iPhone and Android. Build rituals, check in on your mood, keep memories and share progress with people you trust. Your data stays in the EU.
-- [Livet for Teams: workplace wellbeing your people keep using](https://livet.social/teams/): Livet for Teams puts colleagues and friends on one free app. Companies see anonymous group trends on a dashboard tuned to what they care about. Ask about a pilot.
+
+- [Free habit tracker, mood journal and accountability app](https://livet.social/): Livet is a free habit tracker and mood journal for iPhone and Android. Build rituals and gym habits, track your mood and share progress with friends. EU data.
+- [Guides to habits, training and mood](https://livet.social/guides/): Practical guides to Atomic Habits and Ray Dalio's Principles, the 75 Soft challenge, a steady gym habit, mood tracking and finding an accountability partner.
+- [Livet for Teams: employee wellbeing app people keep using](https://livet.social/teams/): An employee wellbeing app with habits, mood check-ins and team challenges. Colleagues and friends share one free app; companies see anonymous group trends.
 - [About Livet: founders, investors and press kit](https://livet.social/about/): Livet is built by Ankur Jajoo (CEO), Ankit Jajoo (CMO) and Anmol Pandey (CTO). Traction, market, business model, roadmap, press kit and how to reach us.
 - [Privacy notice, terms and security](https://livet.social/legal/): How this website handles your data, the terms for using it, and how to report a security issue. No cookies, no analytics, no trackers.
 
+## Guides
+
+- [Atomic Habits tracker: habit stacking and the four laws](https://livet.social/guides/atomic-habits/index.md): Put Atomic Habits into practice with a free habit tracker: stack new habits onto old ones, start with two minutes and never miss twice. iPhone and Android.
+- [Ray Dalio's Principles summary: a weekly review habit](https://livet.social/guides/ray-dalio-principles/index.md): A short summary of Ray Dalio's Principles and how to practise pain + reflection = progress with a weekly review, daily mood check-ins and a free app.
+- [The best books on habits, and one practice from each](https://livet.social/guides/habit-books/index.md): Atomic Habits, The Power of Habit, Tiny Habits, Principles, Can't Hurt Me and Deep Work: each book's main idea and one habit to start from it.
+- [Gym habit tracker: how to train consistently](https://livet.social/guides/gym-habit/index.md): How to make the gym a habit: train four times a week for six weeks, fix the time, shrink bad days and track consistency with friends. Free on iPhone and Android.
+- [75 Soft challenge rules and a free tracker with friends](https://livet.social/guides/75-soft-challenge/index.md): The 75 Soft challenge rules, how 75 Soft compares with 75 Hard, and how to track all four daily tasks free with friends on iPhone and Android.
+- [Mood tracker and journal prompts for better mental health](https://livet.social/guides/mood-tracking/index.md): How mood tracking and journaling help you notice patterns in your mental health, twelve journal prompts, and a free private mood tracker for iPhone and Android.
+- [Habit tracker with friends: why accountability works](https://livet.social/guides/habit-tracker-with-friends/index.md): Why an accountability partner helps you keep habits, what the research says, and how to track habits with friends for free while keeping the rest private.
+
+## Calendars
+
+- [A habit stack a day](https://livet.social/cal/habit-stack.ics): One small habit-stacking idea every morning at 08:00, in the spirit of Atomic Habits.
+- [75 Soft from 1 January 2027](https://livet.social/cal/75-soft-2027.ics): All-day reminders from 1 January to 16 March 2027, with the day count and the four rules.
+- [Weekly review, Sundays at 19:00](https://livet.social/cal/weekly-review.ics): Twenty minutes every Sunday evening with three questions about your week, after Ray Dalio's Principles.
+- [Four gym sessions a week](https://livet.social/cal/gym-week.ics): Monday, Tuesday, Thursday and Saturday at 18:00. Download the file instead to move them around your week.
+
 ## Download
+
 - [App Store](https://apps.apple.com/app/livet/id6762581387)
 - [Google Play](https://play.google.com/store/apps/details?id=com.flutterfly.equanimity)
+
+## Optional
+
+- [All guides in one file](https://livet.social/llms-full.txt): the full text of every guide, in Markdown.

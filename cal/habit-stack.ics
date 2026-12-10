@@ -1,0 +1,4864 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Livet//Calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Livet · A habit stack a day
+X-WR-CALDESC:One small habit-stacking idea every morning at 08:00\, in the 
+ spirit of Atomic Habits.
+NAME:Livet · A habit stack a day
+DESCRIPTION:One small habit-stacking idea every morning at 08:00\, in the s
+ pirit of Atomic Habits.
+X-APPLE-CALENDAR-COLOR:#4C662B
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:stack-2026-12-03@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261203T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink a full glass of water
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I pour 
+ my morning coffee\, I will drink a full glass of water.\n\nHow habit stack
+ ing works: https://livet.social/guides/atomic-habits/\nTrack it free in Li
+ vet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-04@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261204T080000
+DURATION:PT10M
+SUMMARY:Habit stack: open the curtains and stand in the light for a minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I switc
+ h off my alarm\, I will open the curtains and stand in the light for a min
+ ute.\n\nHow habit stacking works: https://livet.social/guides/atomic-habit
+ s/\nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-05@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261205T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write down the one task that matters most today
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own at my desk\, I will write down the one task that matters most today.\n
+ \nHow habit stacking works: https://livet.social/guides/atomic-habits/\nTr
+ ack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-06@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261206T080000
+DURATION:PT10M
+SUMMARY:Habit stack: walk for ten minutes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I close
+  my laptop for lunch\, I will walk for ten minutes.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-07@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261207T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read one page
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I brush
+  my teeth at night\, I will read one page.\n\nHow habit stacking works: ht
+ tps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https://
+ livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-08@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261208T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write one honest line about my day
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get i
+ nto bed\, I will write one honest line about my day.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-09@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261209T080000
+DURATION:PT10M
+SUMMARY:Habit stack: do ten squats
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I put t
+ he kettle on\, I will do ten squats.\n\nHow habit stacking works: https://
+ livet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.
+ social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-10@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261210T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take three slow breaths
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I lock 
+ the front door in the morning\, I will take three slow breaths.\n\nHow hab
+ it stacking works: https://livet.social/guides/atomic-habits/\nTrack it fr
+ ee in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-11@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261211T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put my phone on charge in another room
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h dinner\, I will put my phone on charge in another room.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-12@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261212T080000
+DURATION:PT10M
+SUMMARY:Habit stack: lay out tomorrow's training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I take 
+ my shoes off at home\, I will lay out tomorrow's training clothes.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-13@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261213T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send a message to one friend
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my firs
+ t meeting\, I will send a message to one friend.\n\nHow habit stacking wor
+ ks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: ht
+ tps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-14@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261214T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take the stairs
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get o
+ ff the bus or park the car\, I will take the stairs.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-15@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261215T080000
+DURATION:PT10M
+SUMMARY:Habit stack: keep email closed until my first task is done
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I open 
+ my laptop\, I will keep email closed until my first task is done.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-16@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261216T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch my neck and shoulders
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I refil
+ l my water bottle\, I will stretch my neck and shoulders.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-17@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261217T080000
+DURATION:PT10M
+SUMMARY:Habit stack: name one thing that went well this morning
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own for lunch\, I will name one thing that went well this morning.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-18@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261218T080000
+DURATION:PT10M
+SUMMARY:Habit stack: check in on my mood from 1 to 10
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I make 
+ my bed\, I will check in on my mood from 1 to 10.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-19@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261219T080000
+DURATION:PT10M
+SUMMARY:Habit stack: clear one surface
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I start
+  the dishwasher\, I will clear one surface.\n\nHow habit stacking works: h
+ ttps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:/
+ /livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-20@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261220T080000
+DURATION:PT10M
+SUMMARY:Habit stack: log it before I shower
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h a workout\, I will log it before I shower.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-21@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261221T080000
+DURATION:PT10M
+SUMMARY:Habit stack: change into training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I hang 
+ up my coat\, I will change into training clothes.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-22@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261222T080000
+DURATION:PT10M
+SUMMARY:Habit stack: choose tomorrow's first ritual
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I plug 
+ in my phone at night\, I will choose tomorrow's first ritual.\n\nHow habit
+  stacking works: https://livet.social/guides/atomic-habits/\nTrack it free
+  in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-23@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261223T080000
+DURATION:PT10M
+SUMMARY:Habit stack: ask the person serving how their day is going
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I order
+  a coffee\, I will ask the person serving how their day is going.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-24@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261224T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read for five stops before I scroll
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the train\, I will read for five stops before I scroll.\n\nHow habi
+ t stacking works: https://livet.social/guides/atomic-habits/\nTrack it fre
+ e in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-25@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261225T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch for one minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I showe
+ r\, I will stretch for one minute.\n\nHow habit stacking works: https://li
+ vet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.so
+ cial/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-26@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261226T080000
+DURATION:PT10M
+SUMMARY:Habit stack: plan when today's training happens
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I eat b
+ reakfast\, I will plan when today's training happens.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-27@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261227T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write tomorrow's top three
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my last
+  call of the day\, I will write tomorrow's top three.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-28@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261228T080000
+DURATION:PT10M
+SUMMARY:Habit stack: leave my phone in a drawer for the first hour
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get h
+ ome\, I will leave my phone in a drawer for the first hour.\n\nHow habit s
+ tacking works: https://livet.social/guides/atomic-habits/\nTrack it free i
+ n Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-29@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261229T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink half of it straight away
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I fill 
+ a glass of water\, I will drink half of it straight away.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-30@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261230T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send one thank-you message
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the sofa in the evening\, I will send one thank-you message.\n\nHow
+  habit stacking works: https://livet.social/guides/atomic-habits/\nTrack i
+ t free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2026-12-31@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20261231T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put a book on my pillow
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I turn 
+ off the TV\, I will put a book on my pillow.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-01@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270101T080000
+DURATION:PT10M
+SUMMARY:Habit stack: pick the days I train this week
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After Sunday 
+ breakfast\, I will pick the days I train this week.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-02@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270102T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink a full glass of water
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I pour 
+ my morning coffee\, I will drink a full glass of water.\n\nHow habit stack
+ ing works: https://livet.social/guides/atomic-habits/\nTrack it free in Li
+ vet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-03@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270103T080000
+DURATION:PT10M
+SUMMARY:Habit stack: open the curtains and stand in the light for a minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I switc
+ h off my alarm\, I will open the curtains and stand in the light for a min
+ ute.\n\nHow habit stacking works: https://livet.social/guides/atomic-habit
+ s/\nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-04@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270104T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write down the one task that matters most today
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own at my desk\, I will write down the one task that matters most today.\n
+ \nHow habit stacking works: https://livet.social/guides/atomic-habits/\nTr
+ ack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-05@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270105T080000
+DURATION:PT10M
+SUMMARY:Habit stack: walk for ten minutes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I close
+  my laptop for lunch\, I will walk for ten minutes.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-06@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270106T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read one page
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I brush
+  my teeth at night\, I will read one page.\n\nHow habit stacking works: ht
+ tps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https://
+ livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-07@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270107T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write one honest line about my day
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get i
+ nto bed\, I will write one honest line about my day.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-08@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270108T080000
+DURATION:PT10M
+SUMMARY:Habit stack: do ten squats
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I put t
+ he kettle on\, I will do ten squats.\n\nHow habit stacking works: https://
+ livet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.
+ social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-09@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270109T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take three slow breaths
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I lock 
+ the front door in the morning\, I will take three slow breaths.\n\nHow hab
+ it stacking works: https://livet.social/guides/atomic-habits/\nTrack it fr
+ ee in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-10@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270110T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put my phone on charge in another room
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h dinner\, I will put my phone on charge in another room.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-11@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270111T080000
+DURATION:PT10M
+SUMMARY:Habit stack: lay out tomorrow's training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I take 
+ my shoes off at home\, I will lay out tomorrow's training clothes.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-12@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270112T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send a message to one friend
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my firs
+ t meeting\, I will send a message to one friend.\n\nHow habit stacking wor
+ ks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: ht
+ tps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-13@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270113T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take the stairs
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get o
+ ff the bus or park the car\, I will take the stairs.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-14@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270114T080000
+DURATION:PT10M
+SUMMARY:Habit stack: keep email closed until my first task is done
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I open 
+ my laptop\, I will keep email closed until my first task is done.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-15@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270115T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch my neck and shoulders
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I refil
+ l my water bottle\, I will stretch my neck and shoulders.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-16@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270116T080000
+DURATION:PT10M
+SUMMARY:Habit stack: name one thing that went well this morning
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own for lunch\, I will name one thing that went well this morning.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-17@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270117T080000
+DURATION:PT10M
+SUMMARY:Habit stack: check in on my mood from 1 to 10
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I make 
+ my bed\, I will check in on my mood from 1 to 10.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-18@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270118T080000
+DURATION:PT10M
+SUMMARY:Habit stack: clear one surface
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I start
+  the dishwasher\, I will clear one surface.\n\nHow habit stacking works: h
+ ttps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:/
+ /livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-19@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270119T080000
+DURATION:PT10M
+SUMMARY:Habit stack: log it before I shower
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h a workout\, I will log it before I shower.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-20@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270120T080000
+DURATION:PT10M
+SUMMARY:Habit stack: change into training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I hang 
+ up my coat\, I will change into training clothes.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-21@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270121T080000
+DURATION:PT10M
+SUMMARY:Habit stack: choose tomorrow's first ritual
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I plug 
+ in my phone at night\, I will choose tomorrow's first ritual.\n\nHow habit
+  stacking works: https://livet.social/guides/atomic-habits/\nTrack it free
+  in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-22@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270122T080000
+DURATION:PT10M
+SUMMARY:Habit stack: ask the person serving how their day is going
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I order
+  a coffee\, I will ask the person serving how their day is going.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-23@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270123T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read for five stops before I scroll
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the train\, I will read for five stops before I scroll.\n\nHow habi
+ t stacking works: https://livet.social/guides/atomic-habits/\nTrack it fre
+ e in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-24@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270124T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch for one minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I showe
+ r\, I will stretch for one minute.\n\nHow habit stacking works: https://li
+ vet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.so
+ cial/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-25@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270125T080000
+DURATION:PT10M
+SUMMARY:Habit stack: plan when today's training happens
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I eat b
+ reakfast\, I will plan when today's training happens.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-26@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270126T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write tomorrow's top three
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my last
+  call of the day\, I will write tomorrow's top three.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-27@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270127T080000
+DURATION:PT10M
+SUMMARY:Habit stack: leave my phone in a drawer for the first hour
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get h
+ ome\, I will leave my phone in a drawer for the first hour.\n\nHow habit s
+ tacking works: https://livet.social/guides/atomic-habits/\nTrack it free i
+ n Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-28@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270128T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink half of it straight away
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I fill 
+ a glass of water\, I will drink half of it straight away.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-29@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270129T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send one thank-you message
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the sofa in the evening\, I will send one thank-you message.\n\nHow
+  habit stacking works: https://livet.social/guides/atomic-habits/\nTrack i
+ t free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-30@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270130T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put a book on my pillow
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I turn 
+ off the TV\, I will put a book on my pillow.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-01-31@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270131T080000
+DURATION:PT10M
+SUMMARY:Habit stack: pick the days I train this week
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After Sunday 
+ breakfast\, I will pick the days I train this week.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-01@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270201T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink a full glass of water
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I pour 
+ my morning coffee\, I will drink a full glass of water.\n\nHow habit stack
+ ing works: https://livet.social/guides/atomic-habits/\nTrack it free in Li
+ vet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-02@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270202T080000
+DURATION:PT10M
+SUMMARY:Habit stack: open the curtains and stand in the light for a minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I switc
+ h off my alarm\, I will open the curtains and stand in the light for a min
+ ute.\n\nHow habit stacking works: https://livet.social/guides/atomic-habit
+ s/\nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-03@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270203T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write down the one task that matters most today
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own at my desk\, I will write down the one task that matters most today.\n
+ \nHow habit stacking works: https://livet.social/guides/atomic-habits/\nTr
+ ack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-04@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270204T080000
+DURATION:PT10M
+SUMMARY:Habit stack: walk for ten minutes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I close
+  my laptop for lunch\, I will walk for ten minutes.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-05@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270205T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read one page
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I brush
+  my teeth at night\, I will read one page.\n\nHow habit stacking works: ht
+ tps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https://
+ livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-06@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270206T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write one honest line about my day
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get i
+ nto bed\, I will write one honest line about my day.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-07@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270207T080000
+DURATION:PT10M
+SUMMARY:Habit stack: do ten squats
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I put t
+ he kettle on\, I will do ten squats.\n\nHow habit stacking works: https://
+ livet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.
+ social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-08@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270208T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take three slow breaths
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I lock 
+ the front door in the morning\, I will take three slow breaths.\n\nHow hab
+ it stacking works: https://livet.social/guides/atomic-habits/\nTrack it fr
+ ee in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-09@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270209T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put my phone on charge in another room
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h dinner\, I will put my phone on charge in another room.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-10@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270210T080000
+DURATION:PT10M
+SUMMARY:Habit stack: lay out tomorrow's training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I take 
+ my shoes off at home\, I will lay out tomorrow's training clothes.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-11@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270211T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send a message to one friend
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my firs
+ t meeting\, I will send a message to one friend.\n\nHow habit stacking wor
+ ks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: ht
+ tps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-12@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270212T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take the stairs
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get o
+ ff the bus or park the car\, I will take the stairs.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-13@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270213T080000
+DURATION:PT10M
+SUMMARY:Habit stack: keep email closed until my first task is done
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I open 
+ my laptop\, I will keep email closed until my first task is done.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-14@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270214T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch my neck and shoulders
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I refil
+ l my water bottle\, I will stretch my neck and shoulders.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-15@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270215T080000
+DURATION:PT10M
+SUMMARY:Habit stack: name one thing that went well this morning
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own for lunch\, I will name one thing that went well this morning.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-16@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270216T080000
+DURATION:PT10M
+SUMMARY:Habit stack: check in on my mood from 1 to 10
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I make 
+ my bed\, I will check in on my mood from 1 to 10.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-17@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270217T080000
+DURATION:PT10M
+SUMMARY:Habit stack: clear one surface
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I start
+  the dishwasher\, I will clear one surface.\n\nHow habit stacking works: h
+ ttps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:/
+ /livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-18@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270218T080000
+DURATION:PT10M
+SUMMARY:Habit stack: log it before I shower
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h a workout\, I will log it before I shower.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-19@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270219T080000
+DURATION:PT10M
+SUMMARY:Habit stack: change into training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I hang 
+ up my coat\, I will change into training clothes.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-20@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270220T080000
+DURATION:PT10M
+SUMMARY:Habit stack: choose tomorrow's first ritual
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I plug 
+ in my phone at night\, I will choose tomorrow's first ritual.\n\nHow habit
+  stacking works: https://livet.social/guides/atomic-habits/\nTrack it free
+  in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-21@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270221T080000
+DURATION:PT10M
+SUMMARY:Habit stack: ask the person serving how their day is going
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I order
+  a coffee\, I will ask the person serving how their day is going.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-22@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270222T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read for five stops before I scroll
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the train\, I will read for five stops before I scroll.\n\nHow habi
+ t stacking works: https://livet.social/guides/atomic-habits/\nTrack it fre
+ e in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-23@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270223T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch for one minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I showe
+ r\, I will stretch for one minute.\n\nHow habit stacking works: https://li
+ vet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.so
+ cial/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-24@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270224T080000
+DURATION:PT10M
+SUMMARY:Habit stack: plan when today's training happens
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I eat b
+ reakfast\, I will plan when today's training happens.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-25@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270225T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write tomorrow's top three
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my last
+  call of the day\, I will write tomorrow's top three.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-26@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270226T080000
+DURATION:PT10M
+SUMMARY:Habit stack: leave my phone in a drawer for the first hour
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get h
+ ome\, I will leave my phone in a drawer for the first hour.\n\nHow habit s
+ tacking works: https://livet.social/guides/atomic-habits/\nTrack it free i
+ n Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-27@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270227T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink half of it straight away
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I fill 
+ a glass of water\, I will drink half of it straight away.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-02-28@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270228T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send one thank-you message
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the sofa in the evening\, I will send one thank-you message.\n\nHow
+  habit stacking works: https://livet.social/guides/atomic-habits/\nTrack i
+ t free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-01@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270301T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put a book on my pillow
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I turn 
+ off the TV\, I will put a book on my pillow.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-02@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270302T080000
+DURATION:PT10M
+SUMMARY:Habit stack: pick the days I train this week
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After Sunday 
+ breakfast\, I will pick the days I train this week.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-03@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270303T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink a full glass of water
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I pour 
+ my morning coffee\, I will drink a full glass of water.\n\nHow habit stack
+ ing works: https://livet.social/guides/atomic-habits/\nTrack it free in Li
+ vet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-04@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270304T080000
+DURATION:PT10M
+SUMMARY:Habit stack: open the curtains and stand in the light for a minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I switc
+ h off my alarm\, I will open the curtains and stand in the light for a min
+ ute.\n\nHow habit stacking works: https://livet.social/guides/atomic-habit
+ s/\nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-05@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270305T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write down the one task that matters most today
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own at my desk\, I will write down the one task that matters most today.\n
+ \nHow habit stacking works: https://livet.social/guides/atomic-habits/\nTr
+ ack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-06@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270306T080000
+DURATION:PT10M
+SUMMARY:Habit stack: walk for ten minutes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I close
+  my laptop for lunch\, I will walk for ten minutes.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-07@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270307T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read one page
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I brush
+  my teeth at night\, I will read one page.\n\nHow habit stacking works: ht
+ tps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https://
+ livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-08@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270308T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write one honest line about my day
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get i
+ nto bed\, I will write one honest line about my day.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-09@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270309T080000
+DURATION:PT10M
+SUMMARY:Habit stack: do ten squats
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I put t
+ he kettle on\, I will do ten squats.\n\nHow habit stacking works: https://
+ livet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.
+ social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-10@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270310T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take three slow breaths
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I lock 
+ the front door in the morning\, I will take three slow breaths.\n\nHow hab
+ it stacking works: https://livet.social/guides/atomic-habits/\nTrack it fr
+ ee in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-11@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270311T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put my phone on charge in another room
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h dinner\, I will put my phone on charge in another room.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-12@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270312T080000
+DURATION:PT10M
+SUMMARY:Habit stack: lay out tomorrow's training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I take 
+ my shoes off at home\, I will lay out tomorrow's training clothes.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-13@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270313T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send a message to one friend
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my firs
+ t meeting\, I will send a message to one friend.\n\nHow habit stacking wor
+ ks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: ht
+ tps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-14@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270314T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take the stairs
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get o
+ ff the bus or park the car\, I will take the stairs.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-15@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270315T080000
+DURATION:PT10M
+SUMMARY:Habit stack: keep email closed until my first task is done
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I open 
+ my laptop\, I will keep email closed until my first task is done.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-16@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270316T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch my neck and shoulders
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I refil
+ l my water bottle\, I will stretch my neck and shoulders.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-17@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270317T080000
+DURATION:PT10M
+SUMMARY:Habit stack: name one thing that went well this morning
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own for lunch\, I will name one thing that went well this morning.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-18@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270318T080000
+DURATION:PT10M
+SUMMARY:Habit stack: check in on my mood from 1 to 10
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I make 
+ my bed\, I will check in on my mood from 1 to 10.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-19@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270319T080000
+DURATION:PT10M
+SUMMARY:Habit stack: clear one surface
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I start
+  the dishwasher\, I will clear one surface.\n\nHow habit stacking works: h
+ ttps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:/
+ /livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-20@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270320T080000
+DURATION:PT10M
+SUMMARY:Habit stack: log it before I shower
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h a workout\, I will log it before I shower.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-21@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270321T080000
+DURATION:PT10M
+SUMMARY:Habit stack: change into training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I hang 
+ up my coat\, I will change into training clothes.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-22@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270322T080000
+DURATION:PT10M
+SUMMARY:Habit stack: choose tomorrow's first ritual
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I plug 
+ in my phone at night\, I will choose tomorrow's first ritual.\n\nHow habit
+  stacking works: https://livet.social/guides/atomic-habits/\nTrack it free
+  in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-23@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270323T080000
+DURATION:PT10M
+SUMMARY:Habit stack: ask the person serving how their day is going
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I order
+  a coffee\, I will ask the person serving how their day is going.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-24@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270324T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read for five stops before I scroll
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the train\, I will read for five stops before I scroll.\n\nHow habi
+ t stacking works: https://livet.social/guides/atomic-habits/\nTrack it fre
+ e in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-25@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270325T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch for one minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I showe
+ r\, I will stretch for one minute.\n\nHow habit stacking works: https://li
+ vet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.so
+ cial/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-26@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270326T080000
+DURATION:PT10M
+SUMMARY:Habit stack: plan when today's training happens
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I eat b
+ reakfast\, I will plan when today's training happens.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-27@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270327T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write tomorrow's top three
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my last
+  call of the day\, I will write tomorrow's top three.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-28@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270328T080000
+DURATION:PT10M
+SUMMARY:Habit stack: leave my phone in a drawer for the first hour
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get h
+ ome\, I will leave my phone in a drawer for the first hour.\n\nHow habit s
+ tacking works: https://livet.social/guides/atomic-habits/\nTrack it free i
+ n Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-29@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270329T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink half of it straight away
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I fill 
+ a glass of water\, I will drink half of it straight away.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-30@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270330T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send one thank-you message
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the sofa in the evening\, I will send one thank-you message.\n\nHow
+  habit stacking works: https://livet.social/guides/atomic-habits/\nTrack i
+ t free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-03-31@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270331T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put a book on my pillow
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I turn 
+ off the TV\, I will put a book on my pillow.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-01@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270401T080000
+DURATION:PT10M
+SUMMARY:Habit stack: pick the days I train this week
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After Sunday 
+ breakfast\, I will pick the days I train this week.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-02@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270402T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink a full glass of water
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I pour 
+ my morning coffee\, I will drink a full glass of water.\n\nHow habit stack
+ ing works: https://livet.social/guides/atomic-habits/\nTrack it free in Li
+ vet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-03@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270403T080000
+DURATION:PT10M
+SUMMARY:Habit stack: open the curtains and stand in the light for a minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I switc
+ h off my alarm\, I will open the curtains and stand in the light for a min
+ ute.\n\nHow habit stacking works: https://livet.social/guides/atomic-habit
+ s/\nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-04@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270404T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write down the one task that matters most today
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own at my desk\, I will write down the one task that matters most today.\n
+ \nHow habit stacking works: https://livet.social/guides/atomic-habits/\nTr
+ ack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-05@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270405T080000
+DURATION:PT10M
+SUMMARY:Habit stack: walk for ten minutes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I close
+  my laptop for lunch\, I will walk for ten minutes.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-06@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270406T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read one page
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I brush
+  my teeth at night\, I will read one page.\n\nHow habit stacking works: ht
+ tps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https://
+ livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-07@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270407T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write one honest line about my day
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get i
+ nto bed\, I will write one honest line about my day.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-08@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270408T080000
+DURATION:PT10M
+SUMMARY:Habit stack: do ten squats
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I put t
+ he kettle on\, I will do ten squats.\n\nHow habit stacking works: https://
+ livet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.
+ social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-09@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270409T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take three slow breaths
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I lock 
+ the front door in the morning\, I will take three slow breaths.\n\nHow hab
+ it stacking works: https://livet.social/guides/atomic-habits/\nTrack it fr
+ ee in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-10@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270410T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put my phone on charge in another room
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h dinner\, I will put my phone on charge in another room.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-11@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270411T080000
+DURATION:PT10M
+SUMMARY:Habit stack: lay out tomorrow's training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I take 
+ my shoes off at home\, I will lay out tomorrow's training clothes.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-12@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270412T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send a message to one friend
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my firs
+ t meeting\, I will send a message to one friend.\n\nHow habit stacking wor
+ ks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: ht
+ tps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-13@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270413T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take the stairs
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get o
+ ff the bus or park the car\, I will take the stairs.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-14@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270414T080000
+DURATION:PT10M
+SUMMARY:Habit stack: keep email closed until my first task is done
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I open 
+ my laptop\, I will keep email closed until my first task is done.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-15@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270415T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch my neck and shoulders
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I refil
+ l my water bottle\, I will stretch my neck and shoulders.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-16@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270416T080000
+DURATION:PT10M
+SUMMARY:Habit stack: name one thing that went well this morning
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own for lunch\, I will name one thing that went well this morning.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-17@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270417T080000
+DURATION:PT10M
+SUMMARY:Habit stack: check in on my mood from 1 to 10
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I make 
+ my bed\, I will check in on my mood from 1 to 10.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-18@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270418T080000
+DURATION:PT10M
+SUMMARY:Habit stack: clear one surface
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I start
+  the dishwasher\, I will clear one surface.\n\nHow habit stacking works: h
+ ttps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:/
+ /livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-19@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270419T080000
+DURATION:PT10M
+SUMMARY:Habit stack: log it before I shower
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h a workout\, I will log it before I shower.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-20@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270420T080000
+DURATION:PT10M
+SUMMARY:Habit stack: change into training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I hang 
+ up my coat\, I will change into training clothes.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-21@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270421T080000
+DURATION:PT10M
+SUMMARY:Habit stack: choose tomorrow's first ritual
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I plug 
+ in my phone at night\, I will choose tomorrow's first ritual.\n\nHow habit
+  stacking works: https://livet.social/guides/atomic-habits/\nTrack it free
+  in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-22@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270422T080000
+DURATION:PT10M
+SUMMARY:Habit stack: ask the person serving how their day is going
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I order
+  a coffee\, I will ask the person serving how their day is going.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-23@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270423T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read for five stops before I scroll
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the train\, I will read for five stops before I scroll.\n\nHow habi
+ t stacking works: https://livet.social/guides/atomic-habits/\nTrack it fre
+ e in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-24@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270424T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch for one minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I showe
+ r\, I will stretch for one minute.\n\nHow habit stacking works: https://li
+ vet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.so
+ cial/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-25@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270425T080000
+DURATION:PT10M
+SUMMARY:Habit stack: plan when today's training happens
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I eat b
+ reakfast\, I will plan when today's training happens.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-26@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270426T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write tomorrow's top three
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my last
+  call of the day\, I will write tomorrow's top three.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-27@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270427T080000
+DURATION:PT10M
+SUMMARY:Habit stack: leave my phone in a drawer for the first hour
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get h
+ ome\, I will leave my phone in a drawer for the first hour.\n\nHow habit s
+ tacking works: https://livet.social/guides/atomic-habits/\nTrack it free i
+ n Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-28@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270428T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink half of it straight away
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I fill 
+ a glass of water\, I will drink half of it straight away.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-29@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270429T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send one thank-you message
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the sofa in the evening\, I will send one thank-you message.\n\nHow
+  habit stacking works: https://livet.social/guides/atomic-habits/\nTrack i
+ t free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-04-30@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270430T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put a book on my pillow
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I turn 
+ off the TV\, I will put a book on my pillow.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-01@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270501T080000
+DURATION:PT10M
+SUMMARY:Habit stack: pick the days I train this week
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After Sunday 
+ breakfast\, I will pick the days I train this week.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-02@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270502T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink a full glass of water
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I pour 
+ my morning coffee\, I will drink a full glass of water.\n\nHow habit stack
+ ing works: https://livet.social/guides/atomic-habits/\nTrack it free in Li
+ vet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-03@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270503T080000
+DURATION:PT10M
+SUMMARY:Habit stack: open the curtains and stand in the light for a minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I switc
+ h off my alarm\, I will open the curtains and stand in the light for a min
+ ute.\n\nHow habit stacking works: https://livet.social/guides/atomic-habit
+ s/\nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-04@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270504T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write down the one task that matters most today
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own at my desk\, I will write down the one task that matters most today.\n
+ \nHow habit stacking works: https://livet.social/guides/atomic-habits/\nTr
+ ack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-05@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270505T080000
+DURATION:PT10M
+SUMMARY:Habit stack: walk for ten minutes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I close
+  my laptop for lunch\, I will walk for ten minutes.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-06@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270506T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read one page
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I brush
+  my teeth at night\, I will read one page.\n\nHow habit stacking works: ht
+ tps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https://
+ livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-07@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270507T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write one honest line about my day
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get i
+ nto bed\, I will write one honest line about my day.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-08@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270508T080000
+DURATION:PT10M
+SUMMARY:Habit stack: do ten squats
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I put t
+ he kettle on\, I will do ten squats.\n\nHow habit stacking works: https://
+ livet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.
+ social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-09@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270509T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take three slow breaths
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I lock 
+ the front door in the morning\, I will take three slow breaths.\n\nHow hab
+ it stacking works: https://livet.social/guides/atomic-habits/\nTrack it fr
+ ee in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-10@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270510T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put my phone on charge in another room
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h dinner\, I will put my phone on charge in another room.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-11@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270511T080000
+DURATION:PT10M
+SUMMARY:Habit stack: lay out tomorrow's training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I take 
+ my shoes off at home\, I will lay out tomorrow's training clothes.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-12@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270512T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send a message to one friend
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my firs
+ t meeting\, I will send a message to one friend.\n\nHow habit stacking wor
+ ks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: ht
+ tps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-13@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270513T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take the stairs
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get o
+ ff the bus or park the car\, I will take the stairs.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-14@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270514T080000
+DURATION:PT10M
+SUMMARY:Habit stack: keep email closed until my first task is done
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I open 
+ my laptop\, I will keep email closed until my first task is done.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-15@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270515T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch my neck and shoulders
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I refil
+ l my water bottle\, I will stretch my neck and shoulders.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-16@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270516T080000
+DURATION:PT10M
+SUMMARY:Habit stack: name one thing that went well this morning
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own for lunch\, I will name one thing that went well this morning.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-17@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270517T080000
+DURATION:PT10M
+SUMMARY:Habit stack: check in on my mood from 1 to 10
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I make 
+ my bed\, I will check in on my mood from 1 to 10.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-18@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270518T080000
+DURATION:PT10M
+SUMMARY:Habit stack: clear one surface
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I start
+  the dishwasher\, I will clear one surface.\n\nHow habit stacking works: h
+ ttps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:/
+ /livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-19@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270519T080000
+DURATION:PT10M
+SUMMARY:Habit stack: log it before I shower
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h a workout\, I will log it before I shower.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-20@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270520T080000
+DURATION:PT10M
+SUMMARY:Habit stack: change into training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I hang 
+ up my coat\, I will change into training clothes.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-21@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270521T080000
+DURATION:PT10M
+SUMMARY:Habit stack: choose tomorrow's first ritual
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I plug 
+ in my phone at night\, I will choose tomorrow's first ritual.\n\nHow habit
+  stacking works: https://livet.social/guides/atomic-habits/\nTrack it free
+  in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-22@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270522T080000
+DURATION:PT10M
+SUMMARY:Habit stack: ask the person serving how their day is going
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I order
+  a coffee\, I will ask the person serving how their day is going.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-23@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270523T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read for five stops before I scroll
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the train\, I will read for five stops before I scroll.\n\nHow habi
+ t stacking works: https://livet.social/guides/atomic-habits/\nTrack it fre
+ e in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-24@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270524T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch for one minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I showe
+ r\, I will stretch for one minute.\n\nHow habit stacking works: https://li
+ vet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.so
+ cial/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-25@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270525T080000
+DURATION:PT10M
+SUMMARY:Habit stack: plan when today's training happens
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I eat b
+ reakfast\, I will plan when today's training happens.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-26@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270526T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write tomorrow's top three
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my last
+  call of the day\, I will write tomorrow's top three.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-27@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270527T080000
+DURATION:PT10M
+SUMMARY:Habit stack: leave my phone in a drawer for the first hour
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get h
+ ome\, I will leave my phone in a drawer for the first hour.\n\nHow habit s
+ tacking works: https://livet.social/guides/atomic-habits/\nTrack it free i
+ n Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-28@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270528T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink half of it straight away
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I fill 
+ a glass of water\, I will drink half of it straight away.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-29@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270529T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send one thank-you message
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the sofa in the evening\, I will send one thank-you message.\n\nHow
+  habit stacking works: https://livet.social/guides/atomic-habits/\nTrack i
+ t free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-30@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270530T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put a book on my pillow
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I turn 
+ off the TV\, I will put a book on my pillow.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-05-31@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270531T080000
+DURATION:PT10M
+SUMMARY:Habit stack: pick the days I train this week
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After Sunday 
+ breakfast\, I will pick the days I train this week.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-01@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270601T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink a full glass of water
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I pour 
+ my morning coffee\, I will drink a full glass of water.\n\nHow habit stack
+ ing works: https://livet.social/guides/atomic-habits/\nTrack it free in Li
+ vet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-02@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270602T080000
+DURATION:PT10M
+SUMMARY:Habit stack: open the curtains and stand in the light for a minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I switc
+ h off my alarm\, I will open the curtains and stand in the light for a min
+ ute.\n\nHow habit stacking works: https://livet.social/guides/atomic-habit
+ s/\nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-03@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270603T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write down the one task that matters most today
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own at my desk\, I will write down the one task that matters most today.\n
+ \nHow habit stacking works: https://livet.social/guides/atomic-habits/\nTr
+ ack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-04@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270604T080000
+DURATION:PT10M
+SUMMARY:Habit stack: walk for ten minutes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I close
+  my laptop for lunch\, I will walk for ten minutes.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-05@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270605T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read one page
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I brush
+  my teeth at night\, I will read one page.\n\nHow habit stacking works: ht
+ tps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https://
+ livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-06@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270606T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write one honest line about my day
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get i
+ nto bed\, I will write one honest line about my day.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-07@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270607T080000
+DURATION:PT10M
+SUMMARY:Habit stack: do ten squats
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I put t
+ he kettle on\, I will do ten squats.\n\nHow habit stacking works: https://
+ livet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.
+ social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-08@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270608T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take three slow breaths
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I lock 
+ the front door in the morning\, I will take three slow breaths.\n\nHow hab
+ it stacking works: https://livet.social/guides/atomic-habits/\nTrack it fr
+ ee in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-09@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270609T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put my phone on charge in another room
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h dinner\, I will put my phone on charge in another room.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-10@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270610T080000
+DURATION:PT10M
+SUMMARY:Habit stack: lay out tomorrow's training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I take 
+ my shoes off at home\, I will lay out tomorrow's training clothes.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-11@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270611T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send a message to one friend
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my firs
+ t meeting\, I will send a message to one friend.\n\nHow habit stacking wor
+ ks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: ht
+ tps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-12@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270612T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take the stairs
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get o
+ ff the bus or park the car\, I will take the stairs.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-13@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270613T080000
+DURATION:PT10M
+SUMMARY:Habit stack: keep email closed until my first task is done
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I open 
+ my laptop\, I will keep email closed until my first task is done.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-14@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270614T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch my neck and shoulders
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I refil
+ l my water bottle\, I will stretch my neck and shoulders.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-15@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270615T080000
+DURATION:PT10M
+SUMMARY:Habit stack: name one thing that went well this morning
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own for lunch\, I will name one thing that went well this morning.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-16@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270616T080000
+DURATION:PT10M
+SUMMARY:Habit stack: check in on my mood from 1 to 10
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I make 
+ my bed\, I will check in on my mood from 1 to 10.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-17@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270617T080000
+DURATION:PT10M
+SUMMARY:Habit stack: clear one surface
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I start
+  the dishwasher\, I will clear one surface.\n\nHow habit stacking works: h
+ ttps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:/
+ /livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-18@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270618T080000
+DURATION:PT10M
+SUMMARY:Habit stack: log it before I shower
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h a workout\, I will log it before I shower.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-19@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270619T080000
+DURATION:PT10M
+SUMMARY:Habit stack: change into training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I hang 
+ up my coat\, I will change into training clothes.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-20@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270620T080000
+DURATION:PT10M
+SUMMARY:Habit stack: choose tomorrow's first ritual
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I plug 
+ in my phone at night\, I will choose tomorrow's first ritual.\n\nHow habit
+  stacking works: https://livet.social/guides/atomic-habits/\nTrack it free
+  in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-21@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270621T080000
+DURATION:PT10M
+SUMMARY:Habit stack: ask the person serving how their day is going
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I order
+  a coffee\, I will ask the person serving how their day is going.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-22@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270622T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read for five stops before I scroll
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the train\, I will read for five stops before I scroll.\n\nHow habi
+ t stacking works: https://livet.social/guides/atomic-habits/\nTrack it fre
+ e in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-23@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270623T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch for one minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I showe
+ r\, I will stretch for one minute.\n\nHow habit stacking works: https://li
+ vet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.so
+ cial/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-24@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270624T080000
+DURATION:PT10M
+SUMMARY:Habit stack: plan when today's training happens
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I eat b
+ reakfast\, I will plan when today's training happens.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-25@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270625T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write tomorrow's top three
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my last
+  call of the day\, I will write tomorrow's top three.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-26@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270626T080000
+DURATION:PT10M
+SUMMARY:Habit stack: leave my phone in a drawer for the first hour
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get h
+ ome\, I will leave my phone in a drawer for the first hour.\n\nHow habit s
+ tacking works: https://livet.social/guides/atomic-habits/\nTrack it free i
+ n Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-27@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270627T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink half of it straight away
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I fill 
+ a glass of water\, I will drink half of it straight away.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-28@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270628T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send one thank-you message
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the sofa in the evening\, I will send one thank-you message.\n\nHow
+  habit stacking works: https://livet.social/guides/atomic-habits/\nTrack i
+ t free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-29@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270629T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put a book on my pillow
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I turn 
+ off the TV\, I will put a book on my pillow.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-06-30@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270630T080000
+DURATION:PT10M
+SUMMARY:Habit stack: pick the days I train this week
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After Sunday 
+ breakfast\, I will pick the days I train this week.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-01@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270701T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink a full glass of water
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I pour 
+ my morning coffee\, I will drink a full glass of water.\n\nHow habit stack
+ ing works: https://livet.social/guides/atomic-habits/\nTrack it free in Li
+ vet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-02@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270702T080000
+DURATION:PT10M
+SUMMARY:Habit stack: open the curtains and stand in the light for a minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I switc
+ h off my alarm\, I will open the curtains and stand in the light for a min
+ ute.\n\nHow habit stacking works: https://livet.social/guides/atomic-habit
+ s/\nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-03@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270703T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write down the one task that matters most today
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own at my desk\, I will write down the one task that matters most today.\n
+ \nHow habit stacking works: https://livet.social/guides/atomic-habits/\nTr
+ ack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-04@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270704T080000
+DURATION:PT10M
+SUMMARY:Habit stack: walk for ten minutes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I close
+  my laptop for lunch\, I will walk for ten minutes.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-05@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270705T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read one page
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I brush
+  my teeth at night\, I will read one page.\n\nHow habit stacking works: ht
+ tps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https://
+ livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-06@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270706T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write one honest line about my day
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get i
+ nto bed\, I will write one honest line about my day.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-07@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270707T080000
+DURATION:PT10M
+SUMMARY:Habit stack: do ten squats
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I put t
+ he kettle on\, I will do ten squats.\n\nHow habit stacking works: https://
+ livet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.
+ social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-08@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270708T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take three slow breaths
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I lock 
+ the front door in the morning\, I will take three slow breaths.\n\nHow hab
+ it stacking works: https://livet.social/guides/atomic-habits/\nTrack it fr
+ ee in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-09@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270709T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put my phone on charge in another room
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h dinner\, I will put my phone on charge in another room.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-10@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270710T080000
+DURATION:PT10M
+SUMMARY:Habit stack: lay out tomorrow's training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I take 
+ my shoes off at home\, I will lay out tomorrow's training clothes.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-11@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270711T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send a message to one friend
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my firs
+ t meeting\, I will send a message to one friend.\n\nHow habit stacking wor
+ ks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: ht
+ tps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-12@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270712T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take the stairs
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get o
+ ff the bus or park the car\, I will take the stairs.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-13@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270713T080000
+DURATION:PT10M
+SUMMARY:Habit stack: keep email closed until my first task is done
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I open 
+ my laptop\, I will keep email closed until my first task is done.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-14@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270714T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch my neck and shoulders
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I refil
+ l my water bottle\, I will stretch my neck and shoulders.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-15@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270715T080000
+DURATION:PT10M
+SUMMARY:Habit stack: name one thing that went well this morning
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own for lunch\, I will name one thing that went well this morning.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-16@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270716T080000
+DURATION:PT10M
+SUMMARY:Habit stack: check in on my mood from 1 to 10
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I make 
+ my bed\, I will check in on my mood from 1 to 10.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-17@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270717T080000
+DURATION:PT10M
+SUMMARY:Habit stack: clear one surface
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I start
+  the dishwasher\, I will clear one surface.\n\nHow habit stacking works: h
+ ttps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:/
+ /livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-18@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270718T080000
+DURATION:PT10M
+SUMMARY:Habit stack: log it before I shower
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h a workout\, I will log it before I shower.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-19@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270719T080000
+DURATION:PT10M
+SUMMARY:Habit stack: change into training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I hang 
+ up my coat\, I will change into training clothes.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-20@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270720T080000
+DURATION:PT10M
+SUMMARY:Habit stack: choose tomorrow's first ritual
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I plug 
+ in my phone at night\, I will choose tomorrow's first ritual.\n\nHow habit
+  stacking works: https://livet.social/guides/atomic-habits/\nTrack it free
+  in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-21@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270721T080000
+DURATION:PT10M
+SUMMARY:Habit stack: ask the person serving how their day is going
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I order
+  a coffee\, I will ask the person serving how their day is going.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-22@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270722T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read for five stops before I scroll
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the train\, I will read for five stops before I scroll.\n\nHow habi
+ t stacking works: https://livet.social/guides/atomic-habits/\nTrack it fre
+ e in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-23@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270723T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch for one minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I showe
+ r\, I will stretch for one minute.\n\nHow habit stacking works: https://li
+ vet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.so
+ cial/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-24@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270724T080000
+DURATION:PT10M
+SUMMARY:Habit stack: plan when today's training happens
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I eat b
+ reakfast\, I will plan when today's training happens.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-25@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270725T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write tomorrow's top three
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my last
+  call of the day\, I will write tomorrow's top three.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-26@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270726T080000
+DURATION:PT10M
+SUMMARY:Habit stack: leave my phone in a drawer for the first hour
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get h
+ ome\, I will leave my phone in a drawer for the first hour.\n\nHow habit s
+ tacking works: https://livet.social/guides/atomic-habits/\nTrack it free i
+ n Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-27@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270727T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink half of it straight away
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I fill 
+ a glass of water\, I will drink half of it straight away.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-28@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270728T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send one thank-you message
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the sofa in the evening\, I will send one thank-you message.\n\nHow
+  habit stacking works: https://livet.social/guides/atomic-habits/\nTrack i
+ t free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-29@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270729T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put a book on my pillow
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I turn 
+ off the TV\, I will put a book on my pillow.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-30@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270730T080000
+DURATION:PT10M
+SUMMARY:Habit stack: pick the days I train this week
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After Sunday 
+ breakfast\, I will pick the days I train this week.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-07-31@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270731T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink a full glass of water
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I pour 
+ my morning coffee\, I will drink a full glass of water.\n\nHow habit stack
+ ing works: https://livet.social/guides/atomic-habits/\nTrack it free in Li
+ vet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-01@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270801T080000
+DURATION:PT10M
+SUMMARY:Habit stack: open the curtains and stand in the light for a minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I switc
+ h off my alarm\, I will open the curtains and stand in the light for a min
+ ute.\n\nHow habit stacking works: https://livet.social/guides/atomic-habit
+ s/\nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-02@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270802T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write down the one task that matters most today
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own at my desk\, I will write down the one task that matters most today.\n
+ \nHow habit stacking works: https://livet.social/guides/atomic-habits/\nTr
+ ack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-03@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270803T080000
+DURATION:PT10M
+SUMMARY:Habit stack: walk for ten minutes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I close
+  my laptop for lunch\, I will walk for ten minutes.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-04@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270804T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read one page
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I brush
+  my teeth at night\, I will read one page.\n\nHow habit stacking works: ht
+ tps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https://
+ livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-05@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270805T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write one honest line about my day
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get i
+ nto bed\, I will write one honest line about my day.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-06@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270806T080000
+DURATION:PT10M
+SUMMARY:Habit stack: do ten squats
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I put t
+ he kettle on\, I will do ten squats.\n\nHow habit stacking works: https://
+ livet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.
+ social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-07@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270807T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take three slow breaths
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I lock 
+ the front door in the morning\, I will take three slow breaths.\n\nHow hab
+ it stacking works: https://livet.social/guides/atomic-habits/\nTrack it fr
+ ee in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-08@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270808T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put my phone on charge in another room
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h dinner\, I will put my phone on charge in another room.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-09@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270809T080000
+DURATION:PT10M
+SUMMARY:Habit stack: lay out tomorrow's training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I take 
+ my shoes off at home\, I will lay out tomorrow's training clothes.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-10@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270810T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send a message to one friend
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my firs
+ t meeting\, I will send a message to one friend.\n\nHow habit stacking wor
+ ks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: ht
+ tps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-11@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270811T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take the stairs
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get o
+ ff the bus or park the car\, I will take the stairs.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-12@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270812T080000
+DURATION:PT10M
+SUMMARY:Habit stack: keep email closed until my first task is done
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I open 
+ my laptop\, I will keep email closed until my first task is done.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-13@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270813T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch my neck and shoulders
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I refil
+ l my water bottle\, I will stretch my neck and shoulders.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-14@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270814T080000
+DURATION:PT10M
+SUMMARY:Habit stack: name one thing that went well this morning
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own for lunch\, I will name one thing that went well this morning.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-15@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270815T080000
+DURATION:PT10M
+SUMMARY:Habit stack: check in on my mood from 1 to 10
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I make 
+ my bed\, I will check in on my mood from 1 to 10.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-16@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270816T080000
+DURATION:PT10M
+SUMMARY:Habit stack: clear one surface
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I start
+  the dishwasher\, I will clear one surface.\n\nHow habit stacking works: h
+ ttps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:/
+ /livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-17@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270817T080000
+DURATION:PT10M
+SUMMARY:Habit stack: log it before I shower
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h a workout\, I will log it before I shower.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-18@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270818T080000
+DURATION:PT10M
+SUMMARY:Habit stack: change into training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I hang 
+ up my coat\, I will change into training clothes.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-19@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270819T080000
+DURATION:PT10M
+SUMMARY:Habit stack: choose tomorrow's first ritual
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I plug 
+ in my phone at night\, I will choose tomorrow's first ritual.\n\nHow habit
+  stacking works: https://livet.social/guides/atomic-habits/\nTrack it free
+  in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-20@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270820T080000
+DURATION:PT10M
+SUMMARY:Habit stack: ask the person serving how their day is going
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I order
+  a coffee\, I will ask the person serving how their day is going.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-21@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270821T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read for five stops before I scroll
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the train\, I will read for five stops before I scroll.\n\nHow habi
+ t stacking works: https://livet.social/guides/atomic-habits/\nTrack it fre
+ e in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-22@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270822T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch for one minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I showe
+ r\, I will stretch for one minute.\n\nHow habit stacking works: https://li
+ vet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.so
+ cial/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-23@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270823T080000
+DURATION:PT10M
+SUMMARY:Habit stack: plan when today's training happens
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I eat b
+ reakfast\, I will plan when today's training happens.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-24@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270824T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write tomorrow's top three
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my last
+  call of the day\, I will write tomorrow's top three.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-25@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270825T080000
+DURATION:PT10M
+SUMMARY:Habit stack: leave my phone in a drawer for the first hour
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get h
+ ome\, I will leave my phone in a drawer for the first hour.\n\nHow habit s
+ tacking works: https://livet.social/guides/atomic-habits/\nTrack it free i
+ n Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-26@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270826T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink half of it straight away
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I fill 
+ a glass of water\, I will drink half of it straight away.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-27@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270827T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send one thank-you message
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the sofa in the evening\, I will send one thank-you message.\n\nHow
+  habit stacking works: https://livet.social/guides/atomic-habits/\nTrack i
+ t free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-28@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270828T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put a book on my pillow
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I turn 
+ off the TV\, I will put a book on my pillow.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-29@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270829T080000
+DURATION:PT10M
+SUMMARY:Habit stack: pick the days I train this week
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After Sunday 
+ breakfast\, I will pick the days I train this week.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-30@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270830T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink a full glass of water
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I pour 
+ my morning coffee\, I will drink a full glass of water.\n\nHow habit stack
+ ing works: https://livet.social/guides/atomic-habits/\nTrack it free in Li
+ vet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-08-31@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270831T080000
+DURATION:PT10M
+SUMMARY:Habit stack: open the curtains and stand in the light for a minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I switc
+ h off my alarm\, I will open the curtains and stand in the light for a min
+ ute.\n\nHow habit stacking works: https://livet.social/guides/atomic-habit
+ s/\nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-01@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270901T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write down the one task that matters most today
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own at my desk\, I will write down the one task that matters most today.\n
+ \nHow habit stacking works: https://livet.social/guides/atomic-habits/\nTr
+ ack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-02@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270902T080000
+DURATION:PT10M
+SUMMARY:Habit stack: walk for ten minutes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I close
+  my laptop for lunch\, I will walk for ten minutes.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-03@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270903T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read one page
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I brush
+  my teeth at night\, I will read one page.\n\nHow habit stacking works: ht
+ tps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https://
+ livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-04@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270904T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write one honest line about my day
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get i
+ nto bed\, I will write one honest line about my day.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-05@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270905T080000
+DURATION:PT10M
+SUMMARY:Habit stack: do ten squats
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I put t
+ he kettle on\, I will do ten squats.\n\nHow habit stacking works: https://
+ livet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.
+ social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-06@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270906T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take three slow breaths
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I lock 
+ the front door in the morning\, I will take three slow breaths.\n\nHow hab
+ it stacking works: https://livet.social/guides/atomic-habits/\nTrack it fr
+ ee in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-07@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270907T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put my phone on charge in another room
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h dinner\, I will put my phone on charge in another room.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-08@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270908T080000
+DURATION:PT10M
+SUMMARY:Habit stack: lay out tomorrow's training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I take 
+ my shoes off at home\, I will lay out tomorrow's training clothes.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-09@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270909T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send a message to one friend
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my firs
+ t meeting\, I will send a message to one friend.\n\nHow habit stacking wor
+ ks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: ht
+ tps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-10@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270910T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take the stairs
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get o
+ ff the bus or park the car\, I will take the stairs.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-11@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270911T080000
+DURATION:PT10M
+SUMMARY:Habit stack: keep email closed until my first task is done
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I open 
+ my laptop\, I will keep email closed until my first task is done.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-12@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270912T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch my neck and shoulders
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I refil
+ l my water bottle\, I will stretch my neck and shoulders.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-13@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270913T080000
+DURATION:PT10M
+SUMMARY:Habit stack: name one thing that went well this morning
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own for lunch\, I will name one thing that went well this morning.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-14@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270914T080000
+DURATION:PT10M
+SUMMARY:Habit stack: check in on my mood from 1 to 10
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I make 
+ my bed\, I will check in on my mood from 1 to 10.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-15@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270915T080000
+DURATION:PT10M
+SUMMARY:Habit stack: clear one surface
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I start
+  the dishwasher\, I will clear one surface.\n\nHow habit stacking works: h
+ ttps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:/
+ /livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-16@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270916T080000
+DURATION:PT10M
+SUMMARY:Habit stack: log it before I shower
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h a workout\, I will log it before I shower.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-17@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270917T080000
+DURATION:PT10M
+SUMMARY:Habit stack: change into training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I hang 
+ up my coat\, I will change into training clothes.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-18@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270918T080000
+DURATION:PT10M
+SUMMARY:Habit stack: choose tomorrow's first ritual
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I plug 
+ in my phone at night\, I will choose tomorrow's first ritual.\n\nHow habit
+  stacking works: https://livet.social/guides/atomic-habits/\nTrack it free
+  in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-19@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270919T080000
+DURATION:PT10M
+SUMMARY:Habit stack: ask the person serving how their day is going
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I order
+  a coffee\, I will ask the person serving how their day is going.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-20@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270920T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read for five stops before I scroll
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the train\, I will read for five stops before I scroll.\n\nHow habi
+ t stacking works: https://livet.social/guides/atomic-habits/\nTrack it fre
+ e in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-21@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270921T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch for one minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I showe
+ r\, I will stretch for one minute.\n\nHow habit stacking works: https://li
+ vet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.so
+ cial/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-22@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270922T080000
+DURATION:PT10M
+SUMMARY:Habit stack: plan when today's training happens
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I eat b
+ reakfast\, I will plan when today's training happens.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-23@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270923T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write tomorrow's top three
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my last
+  call of the day\, I will write tomorrow's top three.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-24@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270924T080000
+DURATION:PT10M
+SUMMARY:Habit stack: leave my phone in a drawer for the first hour
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get h
+ ome\, I will leave my phone in a drawer for the first hour.\n\nHow habit s
+ tacking works: https://livet.social/guides/atomic-habits/\nTrack it free i
+ n Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-25@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270925T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink half of it straight away
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I fill 
+ a glass of water\, I will drink half of it straight away.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-26@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270926T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send one thank-you message
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the sofa in the evening\, I will send one thank-you message.\n\nHow
+  habit stacking works: https://livet.social/guides/atomic-habits/\nTrack i
+ t free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-27@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270927T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put a book on my pillow
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I turn 
+ off the TV\, I will put a book on my pillow.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-28@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270928T080000
+DURATION:PT10M
+SUMMARY:Habit stack: pick the days I train this week
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After Sunday 
+ breakfast\, I will pick the days I train this week.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-29@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270929T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink a full glass of water
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I pour 
+ my morning coffee\, I will drink a full glass of water.\n\nHow habit stack
+ ing works: https://livet.social/guides/atomic-habits/\nTrack it free in Li
+ vet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-09-30@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20270930T080000
+DURATION:PT10M
+SUMMARY:Habit stack: open the curtains and stand in the light for a minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I switc
+ h off my alarm\, I will open the curtains and stand in the light for a min
+ ute.\n\nHow habit stacking works: https://livet.social/guides/atomic-habit
+ s/\nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-01@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271001T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write down the one task that matters most today
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own at my desk\, I will write down the one task that matters most today.\n
+ \nHow habit stacking works: https://livet.social/guides/atomic-habits/\nTr
+ ack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-02@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271002T080000
+DURATION:PT10M
+SUMMARY:Habit stack: walk for ten minutes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I close
+  my laptop for lunch\, I will walk for ten minutes.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-03@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271003T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read one page
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I brush
+  my teeth at night\, I will read one page.\n\nHow habit stacking works: ht
+ tps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https://
+ livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-04@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271004T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write one honest line about my day
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get i
+ nto bed\, I will write one honest line about my day.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-05@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271005T080000
+DURATION:PT10M
+SUMMARY:Habit stack: do ten squats
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I put t
+ he kettle on\, I will do ten squats.\n\nHow habit stacking works: https://
+ livet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.
+ social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-06@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271006T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take three slow breaths
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I lock 
+ the front door in the morning\, I will take three slow breaths.\n\nHow hab
+ it stacking works: https://livet.social/guides/atomic-habits/\nTrack it fr
+ ee in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-07@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271007T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put my phone on charge in another room
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h dinner\, I will put my phone on charge in another room.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-08@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271008T080000
+DURATION:PT10M
+SUMMARY:Habit stack: lay out tomorrow's training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I take 
+ my shoes off at home\, I will lay out tomorrow's training clothes.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-09@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271009T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send a message to one friend
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my firs
+ t meeting\, I will send a message to one friend.\n\nHow habit stacking wor
+ ks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: ht
+ tps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-10@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271010T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take the stairs
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get o
+ ff the bus or park the car\, I will take the stairs.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-11@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271011T080000
+DURATION:PT10M
+SUMMARY:Habit stack: keep email closed until my first task is done
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I open 
+ my laptop\, I will keep email closed until my first task is done.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-12@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271012T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch my neck and shoulders
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I refil
+ l my water bottle\, I will stretch my neck and shoulders.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-13@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271013T080000
+DURATION:PT10M
+SUMMARY:Habit stack: name one thing that went well this morning
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own for lunch\, I will name one thing that went well this morning.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-14@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271014T080000
+DURATION:PT10M
+SUMMARY:Habit stack: check in on my mood from 1 to 10
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I make 
+ my bed\, I will check in on my mood from 1 to 10.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-15@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271015T080000
+DURATION:PT10M
+SUMMARY:Habit stack: clear one surface
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I start
+  the dishwasher\, I will clear one surface.\n\nHow habit stacking works: h
+ ttps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:/
+ /livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-16@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271016T080000
+DURATION:PT10M
+SUMMARY:Habit stack: log it before I shower
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h a workout\, I will log it before I shower.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-17@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271017T080000
+DURATION:PT10M
+SUMMARY:Habit stack: change into training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I hang 
+ up my coat\, I will change into training clothes.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-18@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271018T080000
+DURATION:PT10M
+SUMMARY:Habit stack: choose tomorrow's first ritual
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I plug 
+ in my phone at night\, I will choose tomorrow's first ritual.\n\nHow habit
+  stacking works: https://livet.social/guides/atomic-habits/\nTrack it free
+  in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-19@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271019T080000
+DURATION:PT10M
+SUMMARY:Habit stack: ask the person serving how their day is going
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I order
+  a coffee\, I will ask the person serving how their day is going.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-20@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271020T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read for five stops before I scroll
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the train\, I will read for five stops before I scroll.\n\nHow habi
+ t stacking works: https://livet.social/guides/atomic-habits/\nTrack it fre
+ e in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-21@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271021T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch for one minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I showe
+ r\, I will stretch for one minute.\n\nHow habit stacking works: https://li
+ vet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.so
+ cial/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-22@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271022T080000
+DURATION:PT10M
+SUMMARY:Habit stack: plan when today's training happens
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I eat b
+ reakfast\, I will plan when today's training happens.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-23@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271023T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write tomorrow's top three
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my last
+  call of the day\, I will write tomorrow's top three.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-24@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271024T080000
+DURATION:PT10M
+SUMMARY:Habit stack: leave my phone in a drawer for the first hour
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get h
+ ome\, I will leave my phone in a drawer for the first hour.\n\nHow habit s
+ tacking works: https://livet.social/guides/atomic-habits/\nTrack it free i
+ n Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-25@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271025T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink half of it straight away
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I fill 
+ a glass of water\, I will drink half of it straight away.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-26@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271026T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send one thank-you message
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the sofa in the evening\, I will send one thank-you message.\n\nHow
+  habit stacking works: https://livet.social/guides/atomic-habits/\nTrack i
+ t free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-27@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271027T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put a book on my pillow
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I turn 
+ off the TV\, I will put a book on my pillow.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-28@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271028T080000
+DURATION:PT10M
+SUMMARY:Habit stack: pick the days I train this week
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After Sunday 
+ breakfast\, I will pick the days I train this week.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-29@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271029T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink a full glass of water
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I pour 
+ my morning coffee\, I will drink a full glass of water.\n\nHow habit stack
+ ing works: https://livet.social/guides/atomic-habits/\nTrack it free in Li
+ vet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-30@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271030T080000
+DURATION:PT10M
+SUMMARY:Habit stack: open the curtains and stand in the light for a minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I switc
+ h off my alarm\, I will open the curtains and stand in the light for a min
+ ute.\n\nHow habit stacking works: https://livet.social/guides/atomic-habit
+ s/\nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-10-31@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271031T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write down the one task that matters most today
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own at my desk\, I will write down the one task that matters most today.\n
+ \nHow habit stacking works: https://livet.social/guides/atomic-habits/\nTr
+ ack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-01@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271101T080000
+DURATION:PT10M
+SUMMARY:Habit stack: walk for ten minutes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I close
+  my laptop for lunch\, I will walk for ten minutes.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-02@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271102T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read one page
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I brush
+  my teeth at night\, I will read one page.\n\nHow habit stacking works: ht
+ tps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https://
+ livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-03@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271103T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write one honest line about my day
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get i
+ nto bed\, I will write one honest line about my day.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-04@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271104T080000
+DURATION:PT10M
+SUMMARY:Habit stack: do ten squats
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I put t
+ he kettle on\, I will do ten squats.\n\nHow habit stacking works: https://
+ livet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.
+ social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-05@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271105T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take three slow breaths
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I lock 
+ the front door in the morning\, I will take three slow breaths.\n\nHow hab
+ it stacking works: https://livet.social/guides/atomic-habits/\nTrack it fr
+ ee in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-06@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271106T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put my phone on charge in another room
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h dinner\, I will put my phone on charge in another room.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-07@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271107T080000
+DURATION:PT10M
+SUMMARY:Habit stack: lay out tomorrow's training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I take 
+ my shoes off at home\, I will lay out tomorrow's training clothes.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-08@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271108T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send a message to one friend
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my firs
+ t meeting\, I will send a message to one friend.\n\nHow habit stacking wor
+ ks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: ht
+ tps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-09@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271109T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take the stairs
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get o
+ ff the bus or park the car\, I will take the stairs.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-10@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271110T080000
+DURATION:PT10M
+SUMMARY:Habit stack: keep email closed until my first task is done
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I open 
+ my laptop\, I will keep email closed until my first task is done.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-11@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271111T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch my neck and shoulders
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I refil
+ l my water bottle\, I will stretch my neck and shoulders.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-12@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271112T080000
+DURATION:PT10M
+SUMMARY:Habit stack: name one thing that went well this morning
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own for lunch\, I will name one thing that went well this morning.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-13@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271113T080000
+DURATION:PT10M
+SUMMARY:Habit stack: check in on my mood from 1 to 10
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I make 
+ my bed\, I will check in on my mood from 1 to 10.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-14@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271114T080000
+DURATION:PT10M
+SUMMARY:Habit stack: clear one surface
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I start
+  the dishwasher\, I will clear one surface.\n\nHow habit stacking works: h
+ ttps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:/
+ /livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-15@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271115T080000
+DURATION:PT10M
+SUMMARY:Habit stack: log it before I shower
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h a workout\, I will log it before I shower.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-16@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271116T080000
+DURATION:PT10M
+SUMMARY:Habit stack: change into training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I hang 
+ up my coat\, I will change into training clothes.\n\nHow habit stacking wo
+ rks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: h
+ ttps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-17@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271117T080000
+DURATION:PT10M
+SUMMARY:Habit stack: choose tomorrow's first ritual
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I plug 
+ in my phone at night\, I will choose tomorrow's first ritual.\n\nHow habit
+  stacking works: https://livet.social/guides/atomic-habits/\nTrack it free
+  in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-18@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271118T080000
+DURATION:PT10M
+SUMMARY:Habit stack: ask the person serving how their day is going
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I order
+  a coffee\, I will ask the person serving how their day is going.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-19@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271119T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read for five stops before I scroll
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the train\, I will read for five stops before I scroll.\n\nHow habi
+ t stacking works: https://livet.social/guides/atomic-habits/\nTrack it fre
+ e in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-20@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271120T080000
+DURATION:PT10M
+SUMMARY:Habit stack: stretch for one minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I showe
+ r\, I will stretch for one minute.\n\nHow habit stacking works: https://li
+ vet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.so
+ cial/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-21@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271121T080000
+DURATION:PT10M
+SUMMARY:Habit stack: plan when today's training happens
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I eat b
+ reakfast\, I will plan when today's training happens.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-22@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271122T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write tomorrow's top three
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my last
+  call of the day\, I will write tomorrow's top three.\n\nHow habit stackin
+ g works: https://livet.social/guides/atomic-habits/\nTrack it free in Live
+ t: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-23@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271123T080000
+DURATION:PT10M
+SUMMARY:Habit stack: leave my phone in a drawer for the first hour
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get h
+ ome\, I will leave my phone in a drawer for the first hour.\n\nHow habit s
+ tacking works: https://livet.social/guides/atomic-habits/\nTrack it free i
+ n Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-24@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271124T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink half of it straight away
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I fill 
+ a glass of water\, I will drink half of it straight away.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-25@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271125T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send one thank-you message
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own on the sofa in the evening\, I will send one thank-you message.\n\nHow
+  habit stacking works: https://livet.social/guides/atomic-habits/\nTrack i
+ t free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-26@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271126T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put a book on my pillow
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I turn 
+ off the TV\, I will put a book on my pillow.\n\nHow habit stacking works: 
+ https://livet.social/guides/atomic-habits/\nTrack it free in Livet: https:
+ //livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-27@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271127T080000
+DURATION:PT10M
+SUMMARY:Habit stack: pick the days I train this week
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After Sunday 
+ breakfast\, I will pick the days I train this week.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-28@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271128T080000
+DURATION:PT10M
+SUMMARY:Habit stack: drink a full glass of water
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I pour 
+ my morning coffee\, I will drink a full glass of water.\n\nHow habit stack
+ ing works: https://livet.social/guides/atomic-habits/\nTrack it free in Li
+ vet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-29@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271129T080000
+DURATION:PT10M
+SUMMARY:Habit stack: open the curtains and stand in the light for a minute
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I switc
+ h off my alarm\, I will open the curtains and stand in the light for a min
+ ute.\n\nHow habit stacking works: https://livet.social/guides/atomic-habit
+ s/\nTrack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-11-30@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271130T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write down the one task that matters most today
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I sit d
+ own at my desk\, I will write down the one task that matters most today.\n
+ \nHow habit stacking works: https://livet.social/guides/atomic-habits/\nTr
+ ack it free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-12-01@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271201T080000
+DURATION:PT10M
+SUMMARY:Habit stack: walk for ten minutes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I close
+  my laptop for lunch\, I will walk for ten minutes.\n\nHow habit stacking 
+ works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet:
+  https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-12-02@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271202T080000
+DURATION:PT10M
+SUMMARY:Habit stack: read one page
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I brush
+  my teeth at night\, I will read one page.\n\nHow habit stacking works: ht
+ tps://livet.social/guides/atomic-habits/\nTrack it free in Livet: https://
+ livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-12-03@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271203T080000
+DURATION:PT10M
+SUMMARY:Habit stack: write one honest line about my day
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get i
+ nto bed\, I will write one honest line about my day.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-12-04@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271204T080000
+DURATION:PT10M
+SUMMARY:Habit stack: do ten squats
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I put t
+ he kettle on\, I will do ten squats.\n\nHow habit stacking works: https://
+ livet.social/guides/atomic-habits/\nTrack it free in Livet: https://livet.
+ social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-12-05@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271205T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take three slow breaths
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I lock 
+ the front door in the morning\, I will take three slow breaths.\n\nHow hab
+ it stacking works: https://livet.social/guides/atomic-habits/\nTrack it fr
+ ee in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-12-06@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271206T080000
+DURATION:PT10M
+SUMMARY:Habit stack: put my phone on charge in another room
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I finis
+ h dinner\, I will put my phone on charge in another room.\n\nHow habit sta
+ cking works: https://livet.social/guides/atomic-habits/\nTrack it free in 
+ Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-12-07@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271207T080000
+DURATION:PT10M
+SUMMARY:Habit stack: lay out tomorrow's training clothes
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I take 
+ my shoes off at home\, I will lay out tomorrow's training clothes.\n\nHow 
+ habit stacking works: https://livet.social/guides/atomic-habits/\nTrack it
+  free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-12-08@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271208T080000
+DURATION:PT10M
+SUMMARY:Habit stack: send a message to one friend
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After my firs
+ t meeting\, I will send a message to one friend.\n\nHow habit stacking wor
+ ks: https://livet.social/guides/atomic-habits/\nTrack it free in Livet: ht
+ tps://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-12-09@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271209T080000
+DURATION:PT10M
+SUMMARY:Habit stack: take the stairs
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I get o
+ ff the bus or park the car\, I will take the stairs.\n\nHow habit stacking
+  works: https://livet.social/guides/atomic-habits/\nTrack it free in Livet
+ : https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stack-2027-12-10@livet.social
+DTSTAMP:20261210T000000Z
+DTSTART:20271210T080000
+DURATION:PT10M
+SUMMARY:Habit stack: keep email closed until my first task is done
+DESCRIPTION:Link a new habit to one you already do.\n\nToday: After I open 
+ my laptop\, I will keep email closed until my first task is done.\n\nHow h
+ abit stacking works: https://livet.social/guides/atomic-habits/\nTrack it 
+ free in Livet: https://livet.social/
+URL:https://livet.social/guides/atomic-habits/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
