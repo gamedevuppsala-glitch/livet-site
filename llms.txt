@@ -20,6 +20,8 @@ Key facts:
 
 - [Free habit tracker, mood journal and accountability app](https://livet.social/): Livet is a free habit tracker and mood journal for iPhone and Android. Build rituals and gym habits, track your mood and share progress with friends. EU data.
 - [Guides to habits, training and mood](https://livet.social/guides/): Practical guides to Atomic Habits and Ray Dalio's Principles, the 75 Soft challenge, a steady gym habit, mood tracking and finding an accountability partner.
+- [Challenge cards: a live day counter for 75 Soft and streaks](https://livet.social/cards/): Make a free card that counts the days of your challenge or streak by itself, like Day 23 of 75. Put it in a GitHub README, Notion or your website.
+- [Livet in ChatGPT and Claude: a free habit planner (MCP)](https://livet.social/ai/): Add Livet's free tools to ChatGPT, Claude or any MCP client: habit stacks, 75 Soft plans, guides and live challenge cards. No account needed.
 - [Livet for Teams: employee wellbeing app people keep using](https://livet.social/teams/): An employee wellbeing app with habits, mood check-ins and team challenges. Colleagues and friends share one free app; companies see anonymous group trends.
 - [About Livet: founders, investors and press kit](https://livet.social/about/): Livet is built by Ankur Jajoo (CEO), Ankit Jajoo (CMO) and Anmol Pandey (CTO). Traction, market, business model, roadmap, press kit and how to reach us.
 - [Privacy notice, terms and security](https://livet.social/legal/): How this website handles your data, the terms for using it, and how to report a security issue. No cookies, no analytics, no trackers.
@@ -40,6 +42,11 @@ Key facts:
 - [75 Soft from 1 January 2027](https://livet.social/cal/75-soft-2027.ics): All-day reminders from 1 January to 16 March 2027, with the day count and the four rules.
 - [Weekly review, Sundays at 19:00](https://livet.social/cal/weekly-review.ics): Twenty minutes every Sunday evening with three questions about your week, after Ray Dalio's Principles.
 - [Four gym sessions a week](https://livet.social/cal/gym-week.ics): Monday, Tuesday, Thursday and Saturday at 18:00. Download the file instead to move them around your week.
+
+## Tools
+
+- [Livet MCP server](https://livet.livet.workers.dev/mcp): a free, read-only MCP server (Streamable HTTP, no sign-in) with tools to plan habit stacks, explain challenges such as 75 Soft, search and read the guides, and make challenge cards.
+- [Challenge cards](https://livet.social/cards/): an image that counts the days of a challenge or streak by itself, for GitHub, Notion and websites.
 
 ## Download
 

@@ -218,6 +218,45 @@ if (rings.length && 'IntersectionObserver' in window && !reduced.matches) {
   rings.forEach(r => io.observe(r));
 }
 
+// Copy buttons: data-copy holds the id of the field to copy
+for (const b of $$('[data-copy]')) {
+  b.addEventListener('click', async () => {
+    const field = document.getElementById(b.dataset.copy);
+    if (!(field instanceof HTMLInputElement || field instanceof HTMLTextAreaElement)) return;
+    const status = b.closest('section')?.querySelector('[data-copy-status]');
+    try { await navigator.clipboard.writeText(field.value); if (status) status.textContent = 'Copied.'; }
+    catch { field.select(); if (status) status.textContent = 'Selected. Press Ctrl+C or Cmd+C to copy.'; }
+  });
+}
+
+// Challenge card maker: the preview and the embed code follow the form
+const maker = $('[data-card-maker]');
+if (maker instanceof HTMLFormElement) {
+  const xml = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const field = n => maker.elements.namedItem(n);
+  const img = $('[data-card-img]'), md = $('[data-card-md]'), code = $('[data-card-html]'), open = $('[data-card-open]');
+  const tz = field('tz');
+  if (tz instanceof HTMLInputElement && !tz.value) { try { tz.value = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch { /* old browser: UTC */ } }
+  let timer = 0;
+  const update = () => {
+    const q = new URLSearchParams();
+    for (const k of ['t', 'start', 'days', 'a', 'theme', 'tz']) {
+      const el = field(k);
+      const v = el && 'value' in el ? String(el.value).trim() : '';
+      if (v && !(k === 'a' && v === 'health') && !(k === 'theme' && v === 'light')) q.set(k, v);
+    }
+    if (!q.get('t') || !q.get('start') || !maker.checkValidity()) return;
+    const src = `${maker.dataset.origin}/card.svg?${q.toString().replace(/\+/g, '%20')}`;
+    const alt = `${q.get('t')}, tracked with Livet`;
+    if (img instanceof HTMLImageElement) { img.src = src; img.alt = alt; }
+    if (open instanceof HTMLAnchorElement) open.href = src;
+    if (md instanceof HTMLTextAreaElement) md.value = `[![${alt.replace(/[[\]]/g, '')}](${src})](${maker.dataset.href})`;
+    if (code instanceof HTMLTextAreaElement) code.value = `<a href="${xml(maker.dataset.href)}"><img src="${xml(src)}" alt="${xml(alt)}" width="540" height="156"></a>`;
+  };
+  maker.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(update, 300); });
+  update();
+}
+
 // Forms: validate, send JSON, show the result inline
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const params = new URLSearchParams(location.search);
