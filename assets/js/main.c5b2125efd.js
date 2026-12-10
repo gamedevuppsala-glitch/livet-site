@@ -6,8 +6,7 @@ const root = document.documentElement;
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 
 // Theme toggle
-const darkMq = matchMedia('(prefers-color-scheme: dark)');
-const isDark = () => (root.getAttribute('data-theme') || (darkMq.matches ? 'dark' : 'light')) === 'dark';
+const isDark = () => root.getAttribute('data-theme') === 'dark';
 function syncThemeLabel() {
   for (const b of $$('[data-theme-toggle]')) b.setAttribute('aria-label', isDark() ? 'Switch to light theme' : 'Switch to dark theme');
 }

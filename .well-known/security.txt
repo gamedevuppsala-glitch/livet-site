@@ -1,5 +1,5 @@
 Contact: mailto:ankit.jajoo369@gmail.com
-Expires: 2027-12-10T10:46:44.647Z
+Expires: 2027-12-10T10:53:09.767Z
 Preferred-Languages: en
 Canonical: https://livet.social/.well-known/security.txt
 Policy: https://livet.social/legal/#security
