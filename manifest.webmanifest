@@ -2,24 +2,24 @@
  "name": "Livet",
  "short_name": "Livet",
  "description": "Track what matters. Grow with intention. Share selectively.",
- "start_url": "/livet-site/",
- "scope": "/livet-site/",
+ "start_url": "/",
+ "scope": "/",
  "display": "standalone",
  "background_color": "#FFF9ED",
  "theme_color": "#FFF9ED",
  "icons": [
   {
-   "src": "/livet-site/icon-192.png",
+   "src": "/icon-192.png",
    "sizes": "192x192",
    "type": "image/png"
   },
   {
-   "src": "/livet-site/icon-512.png",
+   "src": "/icon-512.png",
    "sizes": "512x512",
    "type": "image/png"
   },
   {
-   "src": "/livet-site/favicon.svg",
+   "src": "/favicon.svg",
    "sizes": "any",
    "type": "image/svg+xml"
   }

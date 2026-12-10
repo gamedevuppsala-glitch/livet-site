@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gamedevuppsala-glitch.github.io/livet-site/</loc><lastmod>2026-12-09</lastmod><priority>1</priority></url>
-  <url><loc>https://gamedevuppsala-glitch.github.io/livet-site/teams/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://gamedevuppsala-glitch.github.io/livet-site/about/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
-  <url><loc>https://gamedevuppsala-glitch.github.io/livet-site/legal/</loc><lastmod>2026-12-09</lastmod><priority>0.3</priority></url>
+  <url><loc>https://livet.social/</loc><lastmod>2026-12-10</lastmod><priority>1</priority></url>
+  <url><loc>https://livet.social/teams/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://livet.social/about/</loc><lastmod>2026-12-10</lastmod><priority>0.8</priority></url>
+  <url><loc>https://livet.social/legal/</loc><lastmod>2026-12-10</lastmod><priority>0.3</priority></url>
 </urlset>
